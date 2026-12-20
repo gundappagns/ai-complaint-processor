@@ -1,0 +1,1001 @@
+document_id,customer_name,email,phone,complaint_category,is_complaint,escalation_required,supporting_document_available,case_status,format,style
+complaint_0001,Arjun Sharma,arjun.sharma1@example.com,9339670711,Refund,True,False,True,Open,pdf,form
+complaint_0002,Olivia Singh,olivia.singh2@example.com,(207) 555-3615,Technical Issue,True,True,True,Escalated,txt,form
+complaint_0003,Pooja Mehta,pooja.mehta3@example.com,+91 97201 20328,Service Quality,True,False,True,Resolved,txt,form
+complaint_0004,Sanjay Menon,sanjay.menon4@example.com,(367) 555-7065,Product Defect,True,False,False,Resolved,txt,form
+complaint_0005,Lakshmi Mehta,lakshmi.mehta5@example.com,,Product Defect,True,False,True,Resolved,txt,form
+complaint_0006,Pooja Clark,pooja.clark6@example.com,+1 571-555-4593,Refund,True,False,True,In Progress,pdf,email
+complaint_0007,David Rao,david.rao7@example.com,+91 92876 99353,Service Quality,True,False,True,Open,docx,form
+complaint_0008,Meera Brown,meera.brown8@example.com,9264109919,Product Defect,True,False,True,Open,docx,form
+complaint_0009,Sara Desai,sara.desai9@example.com,,Refund,True,False,False,In Progress,pdf,email
+complaint_0010,Daniel Taylor,daniel.taylor10@example.com,+1 730-555-8397,Billing,True,False,False,Resolved,txt,form
+feedback_0011,Rahul Gupta,rahul.gupta11@example.com,9399012686,Other,False,False,False,No Action Required,docx,form
+complaint_0012,Grace Singh,grace.singh12@example.com,+1 395-555-2545,Billing,True,False,True,In Progress,docx,email
+complaint_0013,Daniel Clark,daniel.clark13@example.com,+91 95073 35112,Refund,True,False,True,In Progress,pdf,email
+complaint_0014,Anita Brown,anita.brown14@example.com,,Refund,True,True,False,Escalated,txt,form
+complaint_0015,Michael Wilson,michael.wilson15@example.com,+1 359-555-4111,Product Defect,True,False,True,Resolved,docx,form
+complaint_0016,Rohan Desai,rohan.desai16@example.com,9533550699,Billing,True,False,False,Open,pdf,form
+complaint_0017,Manish Reddy,manish.reddy17@example.com,(669) 555-6180,Billing,True,False,False,Resolved,txt,form
+complaint_0018,Sophia Verma,sophia.verma18@example.com,+91 95905 96951,Billing,True,False,True,Open,txt,form
+complaint_0019,Pooja Rao,pooja.rao19@example.com,+91 92512 93136,Delivery,True,False,True,Open,txt,email
+feedback_0020,Michael Verma,michael.verma20@example.com,+91 93442 81511,Other,False,False,False,No Action Required,txt,form
+complaint_0021,Imran Joshi,imran.joshi21@example.com,+91 96862 37535,Technical Issue,True,False,False,Resolved,txt,email
+complaint_0022,Olivia Sharma,olivia.sharma22@example.com,(622) 555-5065,Product Defect,True,False,False,Resolved,pdf,email
+complaint_0023,Kavya Sharma,kavya.sharma23@example.com,+1 537-555-5564,Billing,True,False,False,Open,pdf,email
+complaint_0024,Pooja Iyer,pooja.iyer24@example.com,(240) 555-2776,Service Quality,True,True,False,Escalated,pdf,form
+complaint_0025,Aarav Rao,aarav.rao25@example.com,9491079829,Delivery,True,False,False,Resolved,pdf,form
+complaint_0026,Isha Das,isha.das26@example.com,+1 894-555-3851,Service Quality,True,False,True,In Progress,pdf,form
+complaint_0027,Aditya Rao,aditya.rao27@example.com,9807435606,Billing,True,False,False,Resolved,txt,form
+complaint_0028,David Das,david.das28@example.com,9871318048,Technical Issue,True,True,True,Escalated,docx,email
+complaint_0029,Kavya Iyer,kavya.iyer29@example.com,,Billing,True,True,False,Escalated,docx,email
+complaint_0030,Sophia Iyer,sophia.iyer30@example.com,+1 661-555-5246,Refund,True,False,False,Open,txt,form
+complaint_0031,Neha Thomas,neha.thomas31@example.com,9858511779,Refund,True,False,True,Resolved,docx,form
+feedback_0032,Emily Bose,,,Other,False,False,False,No Action Required,docx,email
+complaint_0033,Ethan Singh,ethan.singh33@example.com,,Product Defect,True,False,False,In Progress,docx,form
+complaint_0034,Sara Brown,sara.brown34@example.com,+1 387-555-1823,Product Defect,True,True,True,Escalated,docx,form
+complaint_0035,Priya Clark,priya.clark35@example.com,(430) 555-2124,Technical Issue,True,False,False,Resolved,pdf,form
+complaint_0036,Pooja Joshi,pooja.joshi36@example.com,+91 93683 50768,Billing,True,False,False,In Progress,docx,form
+complaint_0037,Arjun Smith,arjun.smith37@example.com,(746) 555-8018,Technical Issue,True,True,False,Escalated,docx,form
+complaint_0038,Michael Iyer,michael.iyer38@example.com,(831) 555-9817,Delivery,True,True,False,Escalated,docx,form
+complaint_0039,Faisal Sharma,faisal.sharma39@example.com,(387) 555-8988,Refund,True,True,True,Escalated,pdf,email
+complaint_0040,Sara Singh,sara.singh40@example.com,+1 769-555-4937,Technical Issue,True,True,False,Escalated,pdf,form
+complaint_0041,Grace Verma,grace.verma41@example.com,+1 964-555-6419,Product Defect,True,False,True,Open,txt,form
+complaint_0042,Aditya Clark,aditya.clark42@example.com,(303) 555-4180,Product Defect,True,False,False,Resolved,txt,form
+complaint_0043,Meera Sharma,meera.sharma43@example.com,+1 691-555-8216,Product Defect,True,False,True,Resolved,pdf,form
+complaint_0044,Imran Desai,imran.desai44@example.com,+91 97818 89471,Service Quality,True,False,True,Open,docx,email
+complaint_0045,Anita Johnson,anita.johnson45@example.com,+91 94404 91987,Refund,True,False,True,Resolved,pdf,form
+complaint_0046,Kavya Patel,kavya.patel46@example.com,+1 273-555-4824,Product Defect,True,False,True,Open,txt,form
+complaint_0047,Tanvi Menon,tanvi.menon47@example.com,,Product Defect,True,False,False,In Progress,pdf,email
+complaint_0048,Kavya Taylor,kavya.taylor48@example.com,+91 95415 85529,Billing,True,False,False,Open,docx,form
+complaint_0049,Ananya Das,ananya.das49@example.com,+91 93634 53228,Delivery,True,False,True,In Progress,docx,form
+feedback_0050,David Das,david.das50@example.com,(838) 555-9167,Other,False,False,False,No Action Required,txt,form
+complaint_0051,Sophia Wilson,sophia.wilson51@example.com,,Product Defect,True,False,False,In Progress,txt,form
+complaint_0052,Chloe Wilson,chloe.wilson52@example.com,+1 684-555-4993,Delivery,True,False,False,In Progress,pdf,email
+complaint_0053,Aarav Patel,aarav.patel53@example.com,+1 353-555-8316,Service Quality,True,True,True,Escalated,pdf,form
+complaint_0054,Rahul Gupta,rahul.gupta54@example.com,,Delivery,True,False,False,Open,pdf,form
+complaint_0055,Karan Desai,karan.desai55@example.com,,Technical Issue,True,False,False,Resolved,pdf,form
+complaint_0056,Kavya Clark,kavya.clark56@example.com,+91 92646 68153,Refund,True,False,False,In Progress,txt,form
+feedback_0057,Divya Iyer,divya.iyer57@example.com,,Other,False,False,False,No Action Required,pdf,form
+feedback_0058,Pooja Taylor,,,Other,False,False,False,No Action Required,docx,email
+complaint_0059,Michael Wilson,michael.wilson59@example.com,(404) 555-7302,Delivery,True,False,False,Resolved,pdf,email
+complaint_0060,Anita Johnson,anita.johnson60@example.com,(436) 555-6772,Refund,True,False,False,In Progress,pdf,form
+complaint_0061,Sara Patel,sara.patel61@example.com,+1 380-555-4289,Refund,True,False,False,Open,pdf,email
+complaint_0062,Faisal Nair,faisal.nair62@example.com,+91 93306 39571,Technical Issue,True,False,True,Open,txt,form
+complaint_0063,Emily Brown,emily.brown63@example.com,+91 94830 71797,Billing,True,False,False,In Progress,pdf,email
+complaint_0064,Rahul Mehta,rahul.mehta64@example.com,+1 319-555-2592,Refund,True,False,True,Open,docx,email
+complaint_0065,Karan Das,karan.das65@example.com,+1 831-555-7686,Product Defect,True,False,True,Resolved,docx,form
+complaint_0066,Anita Khan,anita.khan66@example.com,+91 98450 22015,Technical Issue,True,False,True,Resolved,txt,form
+complaint_0067,Kavya Gupta,kavya.gupta67@example.com,+91 95542 28964,Refund,True,False,True,In Progress,pdf,email
+complaint_0068,Pooja Mehta,pooja.mehta68@example.com,+1 739-555-2862,Technical Issue,True,False,True,Resolved,docx,email
+complaint_0069,Imran Menon,imran.menon69@example.com,+91 91996 72781,Delivery,True,True,False,Escalated,txt,email
+complaint_0070,Neha Reddy,neha.reddy70@example.com,(591) 555-9692,Product Defect,True,True,False,Escalated,docx,email
+complaint_0071,Aditya Das,aditya.das71@example.com,9544328940,Product Defect,True,False,False,Open,txt,form
+complaint_0072,Sara Desai,sara.desai72@example.com,,Service Quality,True,False,True,Open,pdf,email
+complaint_0073,Tanvi Johnson,tanvi.johnson73@example.com,+91 99313 37884,Refund,True,False,False,In Progress,pdf,email
+complaint_0074,Priya Johnson,priya.johnson74@example.com,(230) 555-3955,Product Defect,True,False,True,Open,pdf,form
+complaint_0075,Sara Clark,sara.clark75@example.com,+1 630-555-8432,Product Defect,True,False,False,Resolved,txt,email
+complaint_0076,Sophia Taylor,sophia.taylor76@example.com,+1 625-555-5475,Refund,True,False,True,Open,pdf,email
+complaint_0077,Rahul Singh,rahul.singh77@example.com,+91 91125 36794,Product Defect,True,False,True,Open,pdf,form
+complaint_0078,Chloe Verma,chloe.verma78@example.com,(274) 555-7505,Technical Issue,True,False,False,Resolved,docx,form
+complaint_0079,Priya Gupta,priya.gupta79@example.com,+1 907-555-6928,Billing,True,True,True,Escalated,docx,form
+complaint_0080,Divya Desai,divya.desai80@example.com,+91 99693 76840,Refund,True,False,False,Open,txt,email
+complaint_0081,Isha Iyer,isha.iyer81@example.com,+91 93902 92306,Delivery,True,True,False,Escalated,txt,form
+complaint_0082,Anita Joshi,anita.joshi82@example.com,(673) 555-8404,Billing,True,False,False,Resolved,pdf,form
+complaint_0083,Lakshmi Johnson,lakshmi.johnson83@example.com,9166436383,Delivery,True,False,True,Resolved,pdf,email
+complaint_0084,John Joshi,john.joshi84@example.com,+1 619-555-6543,Technical Issue,True,False,True,In Progress,docx,form
+complaint_0085,Sara Smith,sara.smith85@example.com,(518) 555-7421,Refund,True,False,False,In Progress,docx,form
+complaint_0086,Michael Rao,michael.rao86@example.com,(517) 555-3953,Refund,True,True,True,Escalated,docx,form
+complaint_0087,Liam Mehta,liam.mehta87@example.com,9741288486,Delivery,True,False,True,Resolved,docx,email
+complaint_0088,Sophia Singh,sophia.singh88@example.com,(681) 555-4178,Product Defect,True,False,False,In Progress,txt,form
+complaint_0089,Pooja Mehta,pooja.mehta89@example.com,(768) 555-2680,Technical Issue,True,False,True,Open,pdf,form
+feedback_0090,Priya Das,priya.das90@example.com,(442) 555-7326,Other,False,False,False,No Action Required,docx,form
+complaint_0091,Faisal Thomas,faisal.thomas91@example.com,(684) 555-3273,Technical Issue,True,True,True,Escalated,docx,form
+complaint_0092,Tanvi Singh,tanvi.singh92@example.com,,Technical Issue,True,False,True,Open,txt,form
+feedback_0093,Tanvi Das,tanvi.das93@example.com,(447) 555-7825,Other,False,False,False,No Action Required,docx,form
+complaint_0094,Chloe Rao,chloe.rao94@example.com,+1 682-555-1713,Technical Issue,True,True,False,Escalated,txt,form
+complaint_0095,Neha Mehta,neha.mehta95@example.com,(859) 555-3868,Technical Issue,True,True,False,Escalated,pdf,email
+complaint_0096,Rahul Kapoor,rahul.kapoor96@example.com,(518) 555-9444,Delivery,True,False,True,Open,docx,form
+complaint_0097,Arjun Joshi,arjun.joshi97@example.com,+1 962-555-8204,Delivery,True,True,False,Escalated,txt,email
+complaint_0098,Michael Desai,michael.desai98@example.com,9685698675,Product Defect,True,True,False,Escalated,pdf,email
+feedback_0099,Ananya Menon,,,Other,False,False,False,No Action Required,txt,email
+complaint_0100,Daniel Joshi,daniel.joshi100@example.com,9133436988,Refund,True,False,True,Open,txt,email
+complaint_0101,Karan Taylor,karan.taylor101@example.com,(581) 555-8273,Billing,True,False,False,In Progress,docx,form
+complaint_0102,Pooja Reddy,pooja.reddy102@example.com,9756998124,Product Defect,True,False,True,In Progress,docx,form
+feedback_0103,Ananya Wilson,,,Other,False,False,False,No Action Required,txt,email
+complaint_0104,Chloe Singh,chloe.singh104@example.com,9950474042,Refund,True,False,False,Resolved,pdf,email
+complaint_0105,Vikram Patel,vikram.patel105@example.com,+1 739-555-7730,Delivery,True,False,False,Open,pdf,form
+complaint_0106,Neha Das,neha.das106@example.com,+91 93034 77908,Refund,True,True,False,Escalated,pdf,email
+complaint_0107,Pooja Kapoor,pooja.kapoor107@example.com,(329) 555-5961,Service Quality,True,False,False,In Progress,docx,email
+feedback_0108,Priya Desai,,,Other,False,False,False,No Action Required,pdf,email
+complaint_0109,Tanvi Brown,tanvi.brown109@example.com,+1 451-555-7653,Product Defect,True,True,True,Escalated,pdf,form
+complaint_0110,Ananya Khan,ananya.khan110@example.com,(728) 555-2739,Product Defect,True,False,True,Resolved,txt,form
+complaint_0111,Lakshmi Smith,lakshmi.smith111@example.com,9919395339,Refund,True,True,False,Escalated,txt,form
+complaint_0112,Anita Mehta,anita.mehta112@example.com,+1 493-555-9793,Billing,True,False,False,Open,txt,email
+complaint_0113,Isha Joshi,isha.joshi113@example.com,+91 97329 76093,Delivery,True,False,True,Open,docx,form
+complaint_0114,Chloe Khan,chloe.khan114@example.com,,Technical Issue,True,True,True,Escalated,docx,form
+complaint_0115,Imran Smith,imran.smith115@example.com,,Delivery,True,False,False,Open,docx,form
+complaint_0116,Grace Reddy,grace.reddy116@example.com,9874597473,Billing,True,False,False,In Progress,docx,form
+complaint_0117,Olivia Thomas,olivia.thomas117@example.com,9540639384,Service Quality,True,False,False,Open,docx,form
+complaint_0118,David Verma,david.verma118@example.com,(893) 555-5331,Service Quality,True,True,False,Escalated,txt,email
+complaint_0119,Aditya Wilson,aditya.wilson119@example.com,(692) 555-6714,Service Quality,True,False,True,Open,docx,form
+feedback_0120,Tanvi Wilson,tanvi.wilson120@example.com,+1 872-555-5201,Other,False,False,False,No Action Required,pdf,form
+complaint_0121,Sanjay Thomas,sanjay.thomas121@example.com,9360337343,Billing,True,False,True,In Progress,pdf,form
+complaint_0122,Olivia Brown,olivia.brown122@example.com,+1 689-555-4267,Product Defect,True,True,False,Escalated,docx,email
+complaint_0123,Olivia Iyer,olivia.iyer123@example.com,+91 97504 74930,Refund,True,False,True,Open,docx,form
+complaint_0124,Ethan Thomas,ethan.thomas124@example.com,+1 480-555-4159,Billing,True,True,False,Escalated,txt,form
+complaint_0125,Daniel Das,daniel.das125@example.com,+91 97567 97720,Billing,True,False,False,Resolved,pdf,form
+complaint_0126,Pooja Brown,pooja.brown126@example.com,,Technical Issue,True,False,False,Resolved,docx,email
+complaint_0127,Tanvi Joshi,tanvi.joshi127@example.com,9243418388,Delivery,True,False,False,Resolved,docx,email
+complaint_0128,Sara Rao,sara.rao128@example.com,,Billing,True,False,True,Open,pdf,form
+complaint_0129,Sophia Mehta,sophia.mehta129@example.com,+1 668-555-1945,Service Quality,True,True,True,Escalated,pdf,email
+feedback_0130,Ananya Wilson,ananya.wilson130@example.com,+91 92130 71875,Other,False,False,False,No Action Required,txt,form
+complaint_0131,Olivia Joshi,olivia.joshi131@example.com,+1 660-555-7184,Delivery,True,False,True,Resolved,docx,form
+complaint_0132,Imran Menon,imran.menon132@example.com,,Refund,True,False,True,Resolved,txt,email
+complaint_0133,Priya Singh,priya.singh133@example.com,+91 91550 68515,Service Quality,True,False,True,In Progress,docx,form
+complaint_0134,Kavya Clark,kavya.clark134@example.com,(443) 555-5944,Refund,True,False,True,Open,docx,email
+complaint_0135,Michael Verma,michael.verma135@example.com,(859) 555-7244,Service Quality,True,True,True,Escalated,pdf,email
+complaint_0136,Karan Menon,karan.menon136@example.com,+1 627-555-9683,Refund,True,True,True,Escalated,txt,form
+complaint_0137,Sanjay Khan,sanjay.khan137@example.com,,Service Quality,True,False,True,Open,docx,form
+complaint_0138,Grace Singh,grace.singh138@example.com,9525880424,Refund,True,False,False,In Progress,pdf,form
+complaint_0139,Lakshmi Kapoor,lakshmi.kapoor139@example.com,+1 247-555-4625,Technical Issue,True,False,True,Resolved,docx,form
+complaint_0140,Faisal Reddy,faisal.reddy140@example.com,+1 941-555-9037,Delivery,True,False,False,Resolved,pdf,email
+complaint_0141,Liam Mehta,liam.mehta141@example.com,+91 91794 10836,Delivery,True,False,True,Resolved,pdf,form
+feedback_0142,Ethan Sharma,ethan.sharma142@example.com,+1 213-555-1274,Other,False,False,False,No Action Required,txt,form
+complaint_0143,Michael Iyer,michael.iyer143@example.com,+91 99591 29516,Refund,True,False,False,Resolved,pdf,email
+complaint_0144,Kavya Patel,kavya.patel144@example.com,+91 91519 22255,Delivery,True,True,False,Escalated,docx,form
+complaint_0145,Liam Mehta,liam.mehta145@example.com,+1 478-555-1762,Billing,True,False,False,In Progress,pdf,email
+complaint_0146,Vikram Patel,vikram.patel146@example.com,9708485104,Delivery,True,False,False,In Progress,docx,form
+complaint_0147,Kavya Desai,kavya.desai147@example.com,,Technical Issue,True,False,True,Resolved,pdf,form
+complaint_0148,Tanvi Singh,tanvi.singh148@example.com,+91 95390 30214,Delivery,True,False,True,Open,txt,form
+complaint_0149,Sara Iyer,sara.iyer149@example.com,+1 306-555-1430,Billing,True,True,False,Escalated,docx,form
+complaint_0150,Emily Iyer,emily.iyer150@example.com,(475) 555-9079,Refund,True,False,True,Resolved,docx,form
+complaint_0151,Isha Menon,isha.menon151@example.com,(207) 555-7483,Product Defect,True,False,True,Open,pdf,email
+complaint_0152,Imran Gupta,imran.gupta152@example.com,9614332794,Product Defect,True,False,False,Resolved,docx,email
+complaint_0153,Sanjay Khan,sanjay.khan153@example.com,9735898931,Service Quality,True,False,True,Resolved,docx,email
+complaint_0154,Ethan Thomas,ethan.thomas154@example.com,9371314895,Technical Issue,True,False,True,Resolved,pdf,form
+complaint_0155,John Wilson,john.wilson155@example.com,+91 92791 42536,Technical Issue,True,False,False,In Progress,txt,email
+complaint_0156,Kavya Rao,kavya.rao156@example.com,9578651079,Product Defect,True,True,False,Escalated,docx,form
+complaint_0157,Ananya Patel,ananya.patel157@example.com,9659542785,Delivery,True,True,False,Escalated,txt,form
+complaint_0158,Meera Taylor,meera.taylor158@example.com,9654044237,Refund,True,False,True,In Progress,pdf,form
+complaint_0159,Isha Menon,isha.menon159@example.com,+1 205-555-4519,Refund,True,False,True,Resolved,pdf,form
+complaint_0160,Emily Johnson,emily.johnson160@example.com,+91 96700 56135,Delivery,True,False,True,In Progress,txt,form
+complaint_0161,Neha Smith,neha.smith161@example.com,9622558165,Technical Issue,True,False,True,In Progress,pdf,email
+complaint_0162,Ethan Thomas,ethan.thomas162@example.com,+1 776-555-9281,Technical Issue,True,True,False,Escalated,pdf,form
+complaint_0163,Kavya Verma,kavya.verma163@example.com,+1 780-555-9115,Service Quality,True,False,False,In Progress,pdf,email
+complaint_0164,Meera Clark,meera.clark164@example.com,,Billing,True,True,True,Escalated,txt,email
+complaint_0165,Ananya Wilson,ananya.wilson165@example.com,+1 370-555-3281,Refund,True,False,False,Open,docx,form
+complaint_0166,Neha Das,neha.das166@example.com,(872) 555-3078,Technical Issue,True,False,False,Open,pdf,email
+complaint_0167,Sanjay Brown,sanjay.brown167@example.com,+1 278-555-2525,Delivery,True,False,False,In Progress,docx,form
+complaint_0168,Ananya Desai,ananya.desai168@example.com,+1 424-555-8039,Refund,True,True,True,Escalated,pdf,form
+complaint_0169,Meera Brown,meera.brown169@example.com,+1 217-555-3035,Refund,True,True,True,Escalated,pdf,form
+complaint_0170,John Reddy,john.reddy170@example.com,9155606161,Delivery,True,False,False,In Progress,txt,form
+complaint_0171,Aarav Sharma,aarav.sharma171@example.com,+91 97919 27324,Delivery,True,False,True,Resolved,txt,form
+complaint_0172,Vikram Rao,vikram.rao172@example.com,9572553155,Product Defect,True,False,False,Open,docx,form
+complaint_0173,Ananya Das,ananya.das173@example.com,9366058599,Product Defect,True,False,False,In Progress,pdf,form
+feedback_0174,Tanvi Brown,tanvi.brown174@example.com,9631381642,Other,False,False,False,No Action Required,pdf,form
+complaint_0175,John Gupta,john.gupta175@example.com,+1 575-555-9951,Technical Issue,True,False,False,Resolved,docx,form
+complaint_0176,Michael Wilson,michael.wilson176@example.com,9397928718,Billing,True,True,False,Escalated,docx,email
+complaint_0177,Vikram Patel,vikram.patel177@example.com,9162176039,Refund,True,False,False,Resolved,pdf,email
+complaint_0178,Aarav Wilson,aarav.wilson178@example.com,+91 93684 75065,Product Defect,True,False,True,In Progress,docx,form
+complaint_0179,Liam Desai,liam.desai179@example.com,+91 99128 69663,Service Quality,True,True,True,Escalated,pdf,form
+feedback_0180,Chloe Sharma,,,Other,False,False,False,No Action Required,txt,email
+complaint_0181,Olivia Singh,olivia.singh181@example.com,,Product Defect,True,False,False,Open,docx,form
+complaint_0182,Imran Gupta,imran.gupta182@example.com,,Refund,True,False,True,Resolved,docx,email
+feedback_0183,Manish Thomas,,,Other,False,False,False,No Action Required,docx,email
+complaint_0184,Aarav Taylor,aarav.taylor184@example.com,,Service Quality,True,False,False,Open,txt,form
+complaint_0185,David Clark,david.clark185@example.com,,Technical Issue,True,False,True,Open,txt,form
+complaint_0186,Lakshmi Gupta,lakshmi.gupta186@example.com,9180195016,Refund,True,False,True,Resolved,pdf,form
+complaint_0187,Pooja Nair,pooja.nair187@example.com,(922) 555-1660,Refund,True,False,True,Open,pdf,form
+complaint_0188,Daniel Menon,daniel.menon188@example.com,9201710492,Delivery,True,False,True,Resolved,txt,form
+complaint_0189,Sara Smith,sara.smith189@example.com,+91 91357 18450,Refund,True,False,True,Open,txt,email
+complaint_0190,Divya Smith,divya.smith190@example.com,+1 709-555-1483,Delivery,True,False,False,In Progress,txt,form
+complaint_0191,Tanvi Bose,tanvi.bose191@example.com,+1 263-555-2437,Product Defect,True,True,False,Escalated,docx,form
+complaint_0192,Ananya Bose,ananya.bose192@example.com,+1 553-555-9231,Product Defect,True,True,True,Escalated,docx,email
+complaint_0193,Liam Joshi,liam.joshi193@example.com,,Billing,True,False,False,Resolved,docx,form
+complaint_0194,Manish Smith,manish.smith194@example.com,(806) 555-1462,Technical Issue,True,False,False,Open,pdf,email
+feedback_0195,Rahul Desai,rahul.desai195@example.com,9121397518,Other,False,False,False,No Action Required,pdf,form
+feedback_0196,Rohan Gupta,,,Other,False,False,False,No Action Required,docx,email
+complaint_0197,Vikram Joshi,vikram.joshi197@example.com,+1 801-555-2655,Product Defect,True,True,False,Escalated,pdf,email
+complaint_0198,Ananya Singh,ananya.singh198@example.com,9506286844,Product Defect,True,False,True,Open,pdf,email
+complaint_0199,Rohan Johnson,rohan.johnson199@example.com,9786815488,Service Quality,True,False,False,Resolved,txt,email
+feedback_0200,Faisal Menon,faisal.menon200@example.com,9367942460,Other,False,False,False,No Action Required,txt,form
+complaint_0201,Emily Menon,emily.menon201@example.com,9544549689,Delivery,True,False,True,Open,pdf,email
+feedback_0202,Divya Menon,divya.menon202@example.com,+91 95831 12631,Other,False,False,False,No Action Required,txt,form
+complaint_0203,Vikram Verma,vikram.verma203@example.com,+91 96536 87860,Service Quality,True,False,False,Open,txt,email
+complaint_0204,Aditya Kapoor,aditya.kapoor204@example.com,(877) 555-5612,Product Defect,True,False,True,Resolved,txt,form
+feedback_0205,Isha Nair,isha.nair205@example.com,,Other,False,False,False,No Action Required,txt,form
+complaint_0206,Ethan Taylor,ethan.taylor206@example.com,+1 390-555-7078,Delivery,True,True,True,Escalated,txt,form
+complaint_0207,Meera Desai,meera.desai207@example.com,+1 975-555-4727,Service Quality,True,False,False,Resolved,txt,form
+complaint_0208,Arjun Menon,arjun.menon208@example.com,9327515325,Refund,True,False,True,Resolved,pdf,form
+complaint_0209,Emily Verma,emily.verma209@example.com,(483) 555-9514,Delivery,True,False,True,Open,pdf,form
+complaint_0210,Ananya Das,ananya.das210@example.com,,Billing,True,False,True,Resolved,txt,form
+complaint_0211,Priya Gupta,priya.gupta211@example.com,,Delivery,True,False,True,Open,docx,form
+complaint_0212,Sara Kapoor,sara.kapoor212@example.com,+1 959-555-8937,Service Quality,True,False,True,Open,docx,form
+complaint_0213,Isha Mehta,isha.mehta213@example.com,+1 252-555-6904,Technical Issue,True,False,False,Resolved,txt,form
+complaint_0214,Ananya Joshi,ananya.joshi214@example.com,(967) 555-2480,Product Defect,True,False,False,Resolved,txt,email
+feedback_0215,Priya Taylor,priya.taylor215@example.com,9795109916,Other,False,False,False,No Action Required,txt,form
+complaint_0216,Sanjay Das,sanjay.das216@example.com,,Refund,True,True,True,Escalated,docx,email
+complaint_0217,Tanvi Patel,tanvi.patel217@example.com,+1 266-555-6509,Product Defect,True,False,True,In Progress,txt,form
+feedback_0218,Neha Clark,,,Other,False,False,False,No Action Required,pdf,email
+complaint_0219,Isha Gupta,isha.gupta219@example.com,9836928463,Service Quality,True,False,False,In Progress,txt,email
+complaint_0220,Neha Clark,neha.clark220@example.com,9829835592,Product Defect,True,False,False,In Progress,txt,email
+complaint_0221,Tanvi Menon,tanvi.menon221@example.com,+1 255-555-2166,Delivery,True,False,False,Open,txt,email
+complaint_0222,Olivia Smith,olivia.smith222@example.com,+1 347-555-6183,Technical Issue,True,False,False,Resolved,txt,email
+complaint_0223,Divya Smith,divya.smith223@example.com,+1 982-555-2442,Refund,True,False,False,In Progress,txt,form
+feedback_0224,Priya Taylor,priya.taylor224@example.com,,Other,False,False,False,No Action Required,txt,form
+feedback_0225,Imran Iyer,imran.iyer225@example.com,+91 95885 48119,Other,False,False,False,No Action Required,txt,form
+complaint_0226,Faisal Bose,faisal.bose226@example.com,9277042316,Delivery,True,False,False,Resolved,txt,form
+complaint_0227,Pooja Verma,pooja.verma227@example.com,+91 92771 95664,Billing,True,False,True,Resolved,txt,form
+complaint_0228,Imran Das,imran.das228@example.com,(838) 555-3247,Delivery,True,False,True,Open,pdf,form
+complaint_0229,Olivia Patel,olivia.patel229@example.com,+1 413-555-8875,Product Defect,True,False,False,Resolved,txt,form
+complaint_0230,Pooja Brown,pooja.brown230@example.com,(471) 555-8606,Billing,True,False,True,Resolved,txt,form
+complaint_0231,Divya Gupta,divya.gupta231@example.com,,Technical Issue,True,False,True,Resolved,txt,form
+complaint_0232,Divya Nair,divya.nair232@example.com,+91 93611 23593,Delivery,True,False,True,Open,txt,form
+complaint_0233,Ethan Nair,ethan.nair233@example.com,+1 248-555-2037,Product Defect,True,False,False,In Progress,pdf,email
+complaint_0234,Grace Joshi,grace.joshi234@example.com,+1 353-555-1894,Billing,True,False,False,In Progress,txt,form
+complaint_0235,Emily Khan,emily.khan235@example.com,,Service Quality,True,True,True,Escalated,txt,email
+complaint_0236,Rahul Verma,rahul.verma236@example.com,+91 95990 76628,Service Quality,True,False,False,Resolved,txt,email
+complaint_0237,Grace Wilson,grace.wilson237@example.com,+1 317-555-2596,Technical Issue,True,False,False,Resolved,docx,form
+complaint_0238,Meera Reddy,meera.reddy238@example.com,9229649816,Delivery,True,False,False,Resolved,pdf,email
+complaint_0239,David Taylor,david.taylor239@example.com,9635613177,Billing,True,False,False,In Progress,pdf,email
+complaint_0240,Neha Nair,neha.nair240@example.com,(717) 555-7302,Delivery,True,False,True,Open,docx,form
+complaint_0241,Chloe Patel,chloe.patel241@example.com,(929) 555-4560,Refund,True,False,False,Resolved,pdf,email
+complaint_0242,Lakshmi Wilson,lakshmi.wilson242@example.com,(776) 555-8870,Service Quality,True,False,False,In Progress,txt,form
+complaint_0243,Divya Patel,divya.patel243@example.com,9166607238,Technical Issue,True,False,True,Open,pdf,email
+complaint_0244,Emily Singh,emily.singh244@example.com,(910) 555-1769,Delivery,True,True,True,Escalated,docx,email
+complaint_0245,John Smith,john.smith245@example.com,9933381221,Technical Issue,True,False,True,Open,txt,form
+complaint_0246,Sanjay Verma,sanjay.verma246@example.com,9727050254,Product Defect,True,False,True,Resolved,docx,form
+complaint_0247,Ethan Smith,ethan.smith247@example.com,+91 96207 78864,Refund,True,False,True,Open,txt,form
+complaint_0248,Tanvi Kapoor,tanvi.kapoor248@example.com,+1 775-555-1144,Billing,True,False,False,In Progress,docx,form
+complaint_0249,Priya Rao,priya.rao249@example.com,(727) 555-9335,Delivery,True,True,True,Escalated,docx,form
+complaint_0250,Vikram Kapoor,vikram.kapoor250@example.com,,Delivery,True,False,False,Open,txt,email
+complaint_0251,Faisal Mehta,faisal.mehta251@example.com,+91 93916 43018,Service Quality,True,False,True,Resolved,txt,form
+complaint_0252,Vikram Clark,vikram.clark252@example.com,+91 96860 75907,Billing,True,False,False,Resolved,pdf,form
+complaint_0253,Neha Clark,neha.clark253@example.com,(850) 555-3360,Product Defect,True,False,True,In Progress,pdf,form
+complaint_0254,Ananya Kapoor,ananya.kapoor254@example.com,9272823429,Refund,True,False,True,Resolved,docx,email
+complaint_0255,Vikram Patel,vikram.patel255@example.com,(301) 555-4234,Technical Issue,True,False,False,In Progress,txt,form
+complaint_0256,Faisal Johnson,faisal.johnson256@example.com,9707256840,Service Quality,True,True,True,Escalated,docx,email
+complaint_0257,Sanjay Joshi,sanjay.joshi257@example.com,(692) 555-8583,Delivery,True,True,False,Escalated,docx,email
+complaint_0258,Isha Reddy,isha.reddy258@example.com,+91 92235 12441,Service Quality,True,False,False,In Progress,pdf,email
+complaint_0259,Daniel Singh,daniel.singh259@example.com,(338) 555-8613,Service Quality,True,False,False,In Progress,pdf,email
+complaint_0260,Neha Menon,neha.menon260@example.com,9890187877,Technical Issue,True,True,True,Escalated,txt,form
+complaint_0261,John Khan,john.khan261@example.com,+1 248-555-1653,Technical Issue,True,True,False,Escalated,txt,form
+complaint_0262,Emily Singh,emily.singh262@example.com,(554) 555-8976,Delivery,True,False,True,Open,txt,form
+complaint_0263,Arjun Taylor,arjun.taylor263@example.com,(938) 555-2856,Delivery,True,False,False,In Progress,txt,form
+complaint_0264,Karan Mehta,karan.mehta264@example.com,9654738715,Delivery,True,False,True,In Progress,pdf,form
+complaint_0265,Karan Smith,karan.smith265@example.com,9769168506,Technical Issue,True,False,False,In Progress,txt,form
+complaint_0266,Karan Johnson,karan.johnson266@example.com,,Service Quality,True,False,False,In Progress,txt,form
+complaint_0267,John Mehta,john.mehta267@example.com,+1 435-555-8899,Delivery,True,True,True,Escalated,docx,form
+feedback_0268,Pooja Kapoor,,,Other,False,False,False,No Action Required,pdf,email
+complaint_0269,Olivia Joshi,olivia.joshi269@example.com,,Product Defect,True,False,False,Open,txt,form
+complaint_0270,John Verma,john.verma270@example.com,(515) 555-6641,Technical Issue,True,True,False,Escalated,txt,email
+complaint_0271,Daniel Gupta,daniel.gupta271@example.com,+91 93633 61000,Technical Issue,True,False,False,Resolved,txt,form
+complaint_0272,Daniel Johnson,daniel.johnson272@example.com,,Refund,True,False,False,In Progress,txt,form
+feedback_0273,Divya Taylor,divya.taylor273@example.com,,Other,False,False,False,No Action Required,txt,form
+complaint_0274,Daniel Khan,daniel.khan274@example.com,,Service Quality,True,False,True,Resolved,pdf,form
+complaint_0275,Chloe Nair,chloe.nair275@example.com,(549) 555-2917,Service Quality,True,False,False,Open,docx,email
+complaint_0276,David Smith,david.smith276@example.com,+1 320-555-5224,Billing,True,True,False,Escalated,pdf,form
+complaint_0277,Tanvi Desai,tanvi.desai277@example.com,(278) 555-3924,Delivery,True,True,True,Escalated,txt,email
+complaint_0278,Manish Clark,manish.clark278@example.com,(412) 555-4755,Refund,True,False,False,Open,docx,form
+complaint_0279,Grace Joshi,grace.joshi279@example.com,+1 789-555-5501,Delivery,True,False,False,Resolved,pdf,form
+complaint_0280,Daniel Taylor,daniel.taylor280@example.com,+1 324-555-9490,Delivery,True,True,False,Escalated,txt,form
+complaint_0281,Manish Reddy,manish.reddy281@example.com,(575) 555-4013,Delivery,True,True,True,Escalated,pdf,form
+complaint_0282,Sanjay Singh,sanjay.singh282@example.com,,Technical Issue,True,False,True,Resolved,pdf,email
+complaint_0283,Ethan Patel,ethan.patel283@example.com,+91 97527 22972,Technical Issue,True,False,False,Resolved,txt,email
+feedback_0284,Pooja Joshi,pooja.joshi284@example.com,+91 96752 99074,Other,False,False,False,No Action Required,pdf,form
+complaint_0285,Tanvi Joshi,tanvi.joshi285@example.com,+1 955-555-8322,Billing,True,True,False,Escalated,docx,form
+complaint_0286,Vikram Desai,vikram.desai286@example.com,9436598800,Product Defect,True,False,False,In Progress,docx,email
+complaint_0287,Olivia Iyer,olivia.iyer287@example.com,+91 93048 40753,Technical Issue,True,False,True,Resolved,pdf,email
+complaint_0288,Daniel Rao,daniel.rao288@example.com,+91 92702 44400,Service Quality,True,False,True,Resolved,txt,email
+complaint_0289,Rahul Taylor,rahul.taylor289@example.com,(688) 555-8654,Service Quality,True,False,False,Open,pdf,form
+complaint_0290,Liam Brown,liam.brown290@example.com,(556) 555-8891,Service Quality,True,False,True,Resolved,txt,form
+complaint_0291,Aarav Wilson,aarav.wilson291@example.com,+1 507-555-1149,Delivery,True,False,False,Open,pdf,email
+complaint_0292,Emily Khan,emily.khan292@example.com,,Refund,True,False,True,In Progress,txt,form
+complaint_0293,Sanjay Wilson,sanjay.wilson293@example.com,9444288576,Billing,True,False,True,Resolved,txt,form
+complaint_0294,Aditya Gupta,aditya.gupta294@example.com,,Technical Issue,True,False,False,Open,docx,form
+complaint_0295,Pooja Khan,pooja.khan295@example.com,+91 95078 60436,Delivery,True,False,False,Resolved,txt,email
+complaint_0296,Imran Gupta,imran.gupta296@example.com,+91 99534 26009,Product Defect,True,True,True,Escalated,docx,email
+feedback_0297,Michael Gupta,michael.gupta297@example.com,(799) 555-2960,Other,False,False,False,No Action Required,txt,form
+complaint_0298,Karan Joshi,karan.joshi298@example.com,9269327426,Delivery,True,False,True,Resolved,txt,form
+complaint_0299,Ananya Menon,ananya.menon299@example.com,+91 97189 56945,Technical Issue,True,False,False,Resolved,pdf,form
+complaint_0300,Sanjay Johnson,sanjay.johnson300@example.com,9173955669,Service Quality,True,False,True,Resolved,docx,form
+complaint_0301,Manish Gupta,manish.gupta301@example.com,+1 395-555-9586,Technical Issue,True,True,True,Escalated,pdf,form
+complaint_0302,Rahul Kapoor,rahul.kapoor302@example.com,9206035856,Billing,True,False,True,In Progress,txt,email
+complaint_0303,Ethan Desai,ethan.desai303@example.com,+91 96913 83140,Technical Issue,True,False,False,Open,pdf,email
+complaint_0304,Imran Desai,imran.desai304@example.com,,Service Quality,True,True,False,Escalated,pdf,form
+complaint_0305,David Wilson,david.wilson305@example.com,+91 93733 33644,Service Quality,True,True,False,Escalated,docx,email
+complaint_0306,John Das,john.das306@example.com,+1 944-555-6299,Service Quality,True,False,True,Resolved,txt,email
+complaint_0307,Priya Rao,priya.rao307@example.com,(207) 555-5920,Refund,True,False,False,Resolved,pdf,form
+complaint_0308,Karan Thomas,karan.thomas308@example.com,9350175561,Product Defect,True,False,False,Open,txt,form
+complaint_0309,Imran Mehta,imran.mehta309@example.com,+1 281-555-1916,Product Defect,True,True,False,Escalated,docx,email
+complaint_0310,Emily Mehta,emily.mehta310@example.com,,Service Quality,True,False,False,Resolved,docx,email
+complaint_0311,Sara Singh,sara.singh311@example.com,+1 352-555-3165,Product Defect,True,False,True,Resolved,txt,email
+complaint_0312,Isha Bose,isha.bose312@example.com,9702549133,Service Quality,True,False,True,Open,docx,form
+complaint_0313,John Joshi,john.joshi313@example.com,,Product Defect,True,False,True,Resolved,pdf,form
+feedback_0314,Arjun Clark,,,Other,False,False,False,No Action Required,txt,email
+complaint_0315,Grace Sharma,grace.sharma315@example.com,9318830034,Service Quality,True,False,False,In Progress,docx,form
+complaint_0316,Anita Patel,anita.patel316@example.com,(255) 555-8617,Technical Issue,True,False,False,Open,txt,email
+complaint_0317,Tanvi Brown,tanvi.brown317@example.com,,Product Defect,True,True,True,Escalated,docx,form
+complaint_0318,Faisal Bose,faisal.bose318@example.com,,Product Defect,True,False,False,In Progress,txt,form
+complaint_0319,Kavya Thomas,kavya.thomas319@example.com,+1 873-555-3248,Billing,True,False,True,Open,docx,email
+complaint_0320,Neha Kapoor,neha.kapoor320@example.com,9248294102,Product Defect,True,False,False,In Progress,txt,form
+complaint_0321,Lakshmi Thomas,lakshmi.thomas321@example.com,(624) 555-7737,Product Defect,True,True,False,Escalated,docx,form
+complaint_0322,Kavya Singh,kavya.singh322@example.com,(282) 555-8808,Refund,True,False,False,In Progress,txt,form
+complaint_0323,Olivia Singh,olivia.singh323@example.com,,Refund,True,False,False,Resolved,docx,form
+complaint_0324,Daniel Johnson,daniel.johnson324@example.com,+91 99530 24328,Delivery,True,True,False,Escalated,pdf,email
+complaint_0325,Anita Kapoor,anita.kapoor325@example.com,+1 512-555-5684,Delivery,True,False,True,Resolved,pdf,form
+complaint_0326,Neha Khan,neha.khan326@example.com,+1 226-555-3930,Delivery,True,False,True,In Progress,docx,email
+complaint_0327,Arjun Desai,arjun.desai327@example.com,+1 850-555-6946,Billing,True,False,False,In Progress,txt,form
+complaint_0328,Karan Iyer,karan.iyer328@example.com,+91 97874 50378,Product Defect,True,False,False,Open,txt,form
+complaint_0329,Ethan Bose,ethan.bose329@example.com,+91 99084 41179,Refund,True,False,True,In Progress,docx,form
+complaint_0330,Aditya Mehta,aditya.mehta330@example.com,+91 96718 14813,Refund,True,False,False,Open,txt,form
+complaint_0331,David Clark,david.clark331@example.com,+91 92525 49229,Product Defect,True,True,False,Escalated,pdf,form
+complaint_0332,Liam Das,liam.das332@example.com,9757187708,Billing,True,False,True,Resolved,pdf,form
+complaint_0333,Ethan Rao,ethan.rao333@example.com,+1 705-555-3947,Service Quality,True,False,True,Resolved,docx,email
+feedback_0334,Olivia Das,,,Other,False,False,False,No Action Required,txt,email
+complaint_0335,Imran Patel,imran.patel335@example.com,(986) 555-1100,Billing,True,False,False,In Progress,docx,email
+complaint_0336,Rahul Brown,rahul.brown336@example.com,9773451395,Delivery,True,False,False,Open,docx,email
+complaint_0337,Lakshmi Verma,lakshmi.verma337@example.com,9719975993,Technical Issue,True,True,False,Escalated,docx,form
+complaint_0338,Rohan Johnson,rohan.johnson338@example.com,(923) 555-6152,Technical Issue,True,False,False,Resolved,txt,email
+complaint_0339,Rohan Nair,rohan.nair339@example.com,+91 94311 22137,Delivery,True,False,True,In Progress,txt,email
+complaint_0340,Meera Rao,meera.rao340@example.com,9320317979,Technical Issue,True,False,True,Resolved,docx,email
+complaint_0341,Rahul Nair,rahul.nair341@example.com,(224) 555-6114,Technical Issue,True,False,True,Open,pdf,form
+complaint_0342,Arjun Sharma,arjun.sharma342@example.com,+91 94384 81110,Product Defect,True,False,False,In Progress,docx,form
+complaint_0343,Priya Bose,priya.bose343@example.com,+91 92735 60279,Billing,True,False,False,Resolved,docx,email
+complaint_0344,Sara Menon,sara.menon344@example.com,+91 98672 22748,Delivery,True,True,True,Escalated,pdf,email
+complaint_0345,Rohan Wilson,rohan.wilson345@example.com,(533) 555-8426,Delivery,True,False,True,Resolved,txt,form
+complaint_0346,Daniel Wilson,daniel.wilson346@example.com,(770) 555-2162,Product Defect,True,False,False,In Progress,txt,email
+complaint_0347,Michael Das,michael.das347@example.com,(758) 555-4869,Refund,True,False,False,In Progress,docx,form
+complaint_0348,Meera Taylor,meera.taylor348@example.com,,Technical Issue,True,False,False,In Progress,txt,email
+complaint_0349,Karan Menon,karan.menon349@example.com,,Refund,True,False,False,Resolved,docx,email
+complaint_0350,Aarav Johnson,aarav.johnson350@example.com,+1 331-555-5819,Billing,True,True,False,Escalated,docx,form
+complaint_0351,Lakshmi Wilson,lakshmi.wilson351@example.com,+1 646-555-9931,Refund,True,False,False,In Progress,pdf,form
+feedback_0352,Neha Sharma,,,Other,False,False,False,No Action Required,txt,email
+complaint_0353,Olivia Menon,olivia.menon353@example.com,+1 839-555-3945,Delivery,True,False,True,In Progress,pdf,form
+complaint_0354,Sanjay Das,sanjay.das354@example.com,,Service Quality,True,True,False,Escalated,docx,form
+complaint_0355,Liam Desai,liam.desai355@example.com,,Technical Issue,True,False,False,Open,txt,form
+complaint_0356,Olivia Joshi,olivia.joshi356@example.com,(497) 555-3744,Billing,True,False,False,In Progress,pdf,form
+complaint_0357,Tanvi Bose,tanvi.bose357@example.com,+91 95552 43036,Refund,True,False,False,In Progress,docx,email
+complaint_0358,John Iyer,john.iyer358@example.com,,Refund,True,False,False,Open,docx,form
+complaint_0359,Sophia Clark,sophia.clark359@example.com,9720362276,Technical Issue,True,False,False,Open,txt,form
+complaint_0360,Emily Taylor,emily.taylor360@example.com,+1 469-555-3378,Service Quality,True,False,False,Open,docx,email
+complaint_0361,Meera Verma,meera.verma361@example.com,+1 826-555-5466,Product Defect,True,False,True,Resolved,pdf,form
+complaint_0362,Rohan Gupta,rohan.gupta362@example.com,+91 92113 11567,Delivery,True,False,True,Resolved,txt,form
+complaint_0363,Aditya Johnson,aditya.johnson363@example.com,+91 92415 89257,Refund,True,True,False,Escalated,docx,form
+complaint_0364,Lakshmi Reddy,lakshmi.reddy364@example.com,+91 95543 18177,Delivery,True,True,False,Escalated,pdf,form
+complaint_0365,Ethan Nair,ethan.nair365@example.com,+1 424-555-2740,Delivery,True,False,True,Open,pdf,form
+complaint_0366,Rahul Taylor,rahul.taylor366@example.com,9851678544,Product Defect,True,False,True,Open,docx,email
+complaint_0367,Kavya Sharma,kavya.sharma367@example.com,,Product Defect,True,True,True,Escalated,txt,email
+complaint_0368,David Patel,david.patel368@example.com,,Billing,True,False,False,Open,txt,email
+complaint_0369,Sophia Clark,sophia.clark369@example.com,+91 94163 13324,Technical Issue,True,False,True,Open,pdf,email
+feedback_0370,Rahul Gupta,,,Other,False,False,False,No Action Required,pdf,email
+complaint_0371,Karan Clark,karan.clark371@example.com,+91 91604 28558,Delivery,True,False,False,In Progress,txt,form
+feedback_0372,Divya Smith,divya.smith372@example.com,+91 92870 75161,Other,False,False,False,No Action Required,docx,form
+complaint_0373,Daniel Gupta,daniel.gupta373@example.com,9445304509,Refund,True,False,True,Open,txt,email
+complaint_0374,Divya Menon,divya.menon374@example.com,+91 93185 23102,Technical Issue,True,False,True,In Progress,docx,email
+complaint_0375,Olivia Wilson,olivia.wilson375@example.com,+1 909-555-3079,Refund,True,False,True,Resolved,pdf,email
+complaint_0376,Sara Brown,sara.brown376@example.com,,Billing,True,False,False,In Progress,pdf,email
+feedback_0377,Aditya Reddy,aditya.reddy377@example.com,+91 93444 99816,Other,False,False,False,No Action Required,docx,form
+complaint_0378,John Patel,john.patel378@example.com,(543) 555-8424,Billing,True,False,False,Resolved,docx,form
+complaint_0379,Olivia Kapoor,olivia.kapoor379@example.com,(436) 555-2804,Product Defect,True,False,True,Resolved,pdf,form
+complaint_0380,David Iyer,david.iyer380@example.com,9591494788,Technical Issue,True,False,True,Resolved,txt,form
+complaint_0381,Olivia Iyer,olivia.iyer381@example.com,9416927261,Service Quality,True,False,True,Resolved,txt,email
+complaint_0382,Sanjay Sharma,sanjay.sharma382@example.com,,Product Defect,True,True,False,Escalated,txt,form
+complaint_0383,Michael Rao,michael.rao383@example.com,+91 98412 74918,Refund,True,False,True,Resolved,txt,email
+complaint_0384,Imran Iyer,imran.iyer384@example.com,+91 98452 70786,Refund,True,False,False,Open,pdf,form
+complaint_0385,Liam Mehta,liam.mehta385@example.com,(915) 555-9887,Service Quality,True,False,False,Open,pdf,email
+complaint_0386,Emily Joshi,emily.joshi386@example.com,+91 96989 58029,Refund,True,False,False,In Progress,pdf,form
+complaint_0387,Kavya Gupta,kavya.gupta387@example.com,(716) 555-7929,Product Defect,True,False,True,Resolved,docx,form
+complaint_0388,Sophia Johnson,sophia.johnson388@example.com,+91 94085 70014,Billing,True,False,True,Resolved,pdf,email
+complaint_0389,Priya Patel,priya.patel389@example.com,9608851530,Product Defect,True,True,True,Escalated,docx,email
+complaint_0390,Faisal Das,faisal.das390@example.com,(698) 555-9686,Service Quality,True,True,False,Escalated,txt,email
+complaint_0391,Anita Thomas,anita.thomas391@example.com,+1 371-555-3634,Technical Issue,True,False,True,In Progress,pdf,email
+complaint_0392,John Iyer,john.iyer392@example.com,+91 96192 55068,Refund,True,True,True,Escalated,docx,email
+complaint_0393,Karan Sharma,karan.sharma393@example.com,(863) 555-5842,Delivery,True,False,True,Open,txt,form
+complaint_0394,Daniel Johnson,daniel.johnson394@example.com,+1 566-555-2515,Product Defect,True,False,True,Resolved,pdf,email
+complaint_0395,Daniel Kapoor,daniel.kapoor395@example.com,+91 96915 62108,Refund,True,False,True,Open,txt,form
+complaint_0396,Sophia Clark,sophia.clark396@example.com,+1 496-555-3683,Technical Issue,True,False,True,Open,txt,form
+feedback_0397,Emily Desai,emily.desai397@example.com,(625) 555-3865,Other,False,False,False,No Action Required,docx,form
+complaint_0398,Emily Patel,emily.patel398@example.com,+91 95947 86704,Product Defect,True,True,True,Escalated,docx,form
+complaint_0399,Tanvi Das,tanvi.das399@example.com,9130539998,Billing,True,False,False,Open,pdf,form
+complaint_0400,John Rao,john.rao400@example.com,+91 95252 31344,Service Quality,True,False,True,Resolved,pdf,form
+complaint_0401,Liam Brown,liam.brown401@example.com,9922961300,Technical Issue,True,False,False,Resolved,txt,email
+complaint_0402,John Nair,john.nair402@example.com,,Refund,True,False,True,In Progress,txt,form
+complaint_0403,Liam Verma,liam.verma403@example.com,+91 97837 70357,Billing,True,False,True,Resolved,pdf,form
+complaint_0404,Imran Sharma,imran.sharma404@example.com,,Technical Issue,True,False,True,Resolved,docx,form
+complaint_0405,Michael Mehta,michael.mehta405@example.com,+91 99412 87748,Billing,True,True,True,Escalated,docx,email
+complaint_0406,Isha Iyer,isha.iyer406@example.com,+91 92487 29078,Technical Issue,True,False,True,Open,txt,email
+complaint_0407,Meera Smith,meera.smith407@example.com,9868596889,Refund,True,False,False,Open,pdf,form
+complaint_0408,Sophia Taylor,sophia.taylor408@example.com,9996297562,Product Defect,True,False,False,Open,txt,email
+complaint_0409,Liam Thomas,liam.thomas409@example.com,(922) 555-5723,Service Quality,True,False,True,Open,docx,form
+complaint_0410,Olivia Patel,olivia.patel410@example.com,+1 394-555-2140,Delivery,True,False,True,Open,txt,email
+complaint_0411,Sara Nair,sara.nair411@example.com,+1 912-555-2666,Technical Issue,True,False,True,Open,docx,form
+complaint_0412,Ethan Reddy,ethan.reddy412@example.com,(975) 555-7557,Product Defect,True,True,False,Escalated,txt,form
+complaint_0413,Priya Nair,priya.nair413@example.com,+91 99161 98880,Billing,True,False,True,Open,txt,form
+complaint_0414,Tanvi Taylor,tanvi.taylor414@example.com,(756) 555-6629,Service Quality,True,False,True,In Progress,pdf,form
+complaint_0415,Imran Wilson,imran.wilson415@example.com,+1 338-555-6119,Technical Issue,True,True,False,Escalated,pdf,form
+complaint_0416,Pooja Bose,pooja.bose416@example.com,+1 832-555-6779,Product Defect,True,True,True,Escalated,pdf,email
+complaint_0417,Emily Nair,emily.nair417@example.com,,Billing,True,False,False,In Progress,txt,form
+complaint_0418,Rahul Menon,rahul.menon418@example.com,+1 782-555-9433,Delivery,True,False,True,Resolved,docx,form
+complaint_0419,Faisal Bose,faisal.bose419@example.com,,Product Defect,True,False,False,Open,docx,form
+complaint_0420,Daniel Singh,daniel.singh420@example.com,+91 92552 87576,Product Defect,True,False,True,Resolved,pdf,email
+complaint_0421,Lakshmi Kapoor,lakshmi.kapoor421@example.com,(840) 555-9443,Delivery,True,False,False,In Progress,docx,email
+complaint_0422,Michael Smith,michael.smith422@example.com,+91 99556 36299,Product Defect,True,True,False,Escalated,pdf,email
+complaint_0423,Aditya Das,aditya.das423@example.com,(862) 555-3631,Product Defect,True,False,True,In Progress,docx,form
+complaint_0424,Michael Brown,michael.brown424@example.com,9271109874,Product Defect,True,False,False,Resolved,docx,email
+complaint_0425,Lakshmi Johnson,lakshmi.johnson425@example.com,+91 97668 57636,Technical Issue,True,False,True,In Progress,txt,form
+complaint_0426,Pooja Bose,pooja.bose426@example.com,9744053238,Billing,True,False,False,Open,docx,email
+complaint_0427,Karan Nair,karan.nair427@example.com,(651) 555-7690,Product Defect,True,False,False,Open,pdf,form
+complaint_0428,John Bose,john.bose428@example.com,(222) 555-1570,Technical Issue,True,False,False,In Progress,txt,email
+complaint_0429,Manish Menon,manish.menon429@example.com,,Billing,True,False,True,Open,pdf,email
+complaint_0430,Rahul Reddy,rahul.reddy430@example.com,+1 683-555-7765,Product Defect,True,False,False,Open,pdf,form
+complaint_0431,Anita Brown,anita.brown431@example.com,+1 857-555-3229,Billing,True,True,False,Escalated,docx,form
+complaint_0432,Lakshmi Menon,lakshmi.menon432@example.com,9379902891,Refund,True,False,True,In Progress,txt,form
+complaint_0433,Kavya Desai,kavya.desai433@example.com,9381087533,Technical Issue,True,False,False,Open,docx,form
+complaint_0434,David Taylor,david.taylor434@example.com,9866183203,Refund,True,False,True,Resolved,txt,form
+complaint_0435,Olivia Iyer,olivia.iyer435@example.com,9130894901,Product Defect,True,False,False,Open,pdf,email
+complaint_0436,Neha Gupta,neha.gupta436@example.com,+1 904-555-4476,Technical Issue,True,True,True,Escalated,docx,form
+complaint_0437,Rahul Sharma,rahul.sharma437@example.com,+1 510-555-7466,Technical Issue,True,True,True,Escalated,docx,email
+complaint_0438,Lakshmi Wilson,lakshmi.wilson438@example.com,9379608825,Billing,True,True,False,Escalated,docx,email
+complaint_0439,Pooja Rao,pooja.rao439@example.com,9438811626,Technical Issue,True,False,True,Open,txt,form
+feedback_0440,Arjun Bose,,,Other,False,False,False,No Action Required,docx,email
+complaint_0441,Ananya Desai,ananya.desai441@example.com,(385) 555-3757,Technical Issue,True,False,False,In Progress,txt,form
+complaint_0442,Priya Patel,priya.patel442@example.com,+91 97458 58963,Service Quality,True,False,True,Open,pdf,email
+complaint_0443,Sanjay Johnson,sanjay.johnson443@example.com,(245) 555-8423,Product Defect,True,False,False,Open,docx,form
+complaint_0444,Sara Khan,sara.khan444@example.com,9927723397,Delivery,True,False,False,Resolved,pdf,email
+complaint_0445,Ethan Das,ethan.das445@example.com,(902) 555-3151,Product Defect,True,False,True,In Progress,pdf,form
+complaint_0446,Rohan Das,rohan.das446@example.com,+91 91662 77284,Product Defect,True,False,False,Open,txt,email
+complaint_0447,Sara Bose,sara.bose447@example.com,9834776489,Product Defect,True,False,False,Open,pdf,email
+complaint_0448,Olivia Nair,olivia.nair448@example.com,(564) 555-5175,Service Quality,True,False,True,Resolved,txt,form
+complaint_0449,David Taylor,david.taylor449@example.com,(550) 555-4066,Refund,True,False,False,Resolved,txt,form
+complaint_0450,Ethan Patel,ethan.patel450@example.com,(908) 555-7471,Product Defect,True,False,True,Resolved,docx,email
+complaint_0451,Karan Brown,karan.brown451@example.com,9192442244,Product Defect,True,False,True,Open,docx,email
+complaint_0452,Grace Sharma,grace.sharma452@example.com,9316185483,Product Defect,True,False,True,In Progress,docx,email
+complaint_0453,Tanvi Mehta,tanvi.mehta453@example.com,+1 726-555-8993,Refund,True,False,False,Open,pdf,form
+complaint_0454,Sophia Wilson,sophia.wilson454@example.com,9409249220,Technical Issue,True,False,False,Resolved,docx,email
+complaint_0455,David Thomas,david.thomas455@example.com,+1 627-555-6902,Delivery,True,False,True,Open,txt,email
+complaint_0456,Ethan Nair,ethan.nair456@example.com,+1 511-555-4845,Refund,True,False,True,In Progress,docx,email
+complaint_0457,Faisal Das,faisal.das457@example.com,9229587788,Service Quality,True,False,False,Resolved,docx,form
+complaint_0458,Anita Menon,anita.menon458@example.com,+91 92734 90028,Service Quality,True,False,False,Open,txt,form
+complaint_0459,Chloe Bose,chloe.bose459@example.com,+91 93527 94815,Product Defect,True,True,False,Escalated,docx,form
+complaint_0460,Tanvi Rao,tanvi.rao460@example.com,(582) 555-7799,Product Defect,True,False,False,In Progress,docx,form
+complaint_0461,Priya Menon,priya.menon461@example.com,+91 99476 19120,Billing,True,True,True,Escalated,docx,form
+complaint_0462,Liam Patel,liam.patel462@example.com,(939) 555-6139,Product Defect,True,False,True,Resolved,docx,form
+complaint_0463,Daniel Kapoor,daniel.kapoor463@example.com,+91 91605 80442,Product Defect,True,True,True,Escalated,txt,form
+complaint_0464,Pooja Singh,pooja.singh464@example.com,(944) 555-7926,Service Quality,True,False,False,Resolved,pdf,form
+complaint_0465,David Gupta,david.gupta465@example.com,9476171636,Product Defect,True,False,True,Resolved,docx,form
+complaint_0466,Michael Das,michael.das466@example.com,+91 97961 27047,Delivery,True,False,False,Resolved,txt,form
+complaint_0467,Ethan Clark,ethan.clark467@example.com,9254990533,Service Quality,True,False,False,Resolved,txt,form
+complaint_0468,Arjun Nair,arjun.nair468@example.com,(242) 555-9565,Refund,True,False,True,Resolved,docx,form
+complaint_0469,Aditya Iyer,aditya.iyer469@example.com,+1 203-555-3004,Service Quality,True,True,True,Escalated,txt,form
+complaint_0470,Neha Thomas,neha.thomas470@example.com,+1 980-555-8371,Technical Issue,True,True,False,Escalated,txt,form
+complaint_0471,Sophia Clark,sophia.clark471@example.com,+91 93713 13251,Service Quality,True,False,True,In Progress,txt,form
+complaint_0472,Chloe Sharma,chloe.sharma472@example.com,9120372732,Product Defect,True,False,True,Open,pdf,form
+feedback_0473,Rohan Das,rohan.das473@example.com,(592) 555-5213,Other,False,False,False,No Action Required,txt,form
+complaint_0474,Pooja Desai,pooja.desai474@example.com,+1 895-555-3772,Billing,True,False,False,In Progress,txt,form
+complaint_0475,Anita Kapoor,anita.kapoor475@example.com,9629332643,Service Quality,True,False,True,Open,txt,form
+complaint_0476,Sanjay Verma,sanjay.verma476@example.com,+91 95035 82706,Technical Issue,True,False,True,Open,docx,form
+complaint_0477,Michael Verma,michael.verma477@example.com,+91 98612 91360,Product Defect,True,False,False,In Progress,docx,form
+feedback_0478,Chloe Patel,,,Other,False,False,False,No Action Required,docx,email
+complaint_0479,Michael Kapoor,michael.kapoor479@example.com,(899) 555-6613,Technical Issue,True,False,False,Resolved,docx,form
+complaint_0480,Aarav Johnson,aarav.johnson480@example.com,+91 93843 64154,Service Quality,True,False,False,Open,txt,email
+complaint_0481,Sophia Taylor,sophia.taylor481@example.com,+1 816-555-6864,Delivery,True,False,True,Resolved,docx,form
+complaint_0482,Isha Desai,isha.desai482@example.com,,Refund,True,False,True,Open,txt,email
+complaint_0483,Daniel Nair,daniel.nair483@example.com,+1 375-555-4174,Technical Issue,True,False,False,Open,docx,form
+complaint_0484,Priya Wilson,priya.wilson484@example.com,,Billing,True,False,True,Open,pdf,form
+complaint_0485,Kavya Mehta,kavya.mehta485@example.com,+1 746-555-8354,Product Defect,True,False,False,Resolved,txt,email
+complaint_0486,Vikram Singh,vikram.singh486@example.com,(519) 555-2029,Technical Issue,True,False,False,In Progress,txt,email
+complaint_0487,Meera Bose,meera.bose487@example.com,(256) 555-6465,Service Quality,True,False,False,Open,txt,form
+complaint_0488,Neha Mehta,neha.mehta488@example.com,+1 257-555-5939,Service Quality,True,False,False,In Progress,txt,form
+complaint_0489,David Khan,david.khan489@example.com,+1 836-555-2659,Product Defect,True,False,False,In Progress,docx,form
+complaint_0490,Chloe Reddy,chloe.reddy490@example.com,+1 943-555-8284,Refund,True,False,True,Resolved,docx,email
+complaint_0491,Karan Thomas,karan.thomas491@example.com,(499) 555-7042,Billing,True,False,False,In Progress,pdf,email
+complaint_0492,Isha Desai,isha.desai492@example.com,+1 912-555-8657,Service Quality,True,False,True,In Progress,docx,email
+complaint_0493,Aarav Brown,aarav.brown493@example.com,9600940025,Service Quality,True,False,True,Resolved,txt,email
+complaint_0494,Priya Verma,priya.verma494@example.com,(651) 555-4185,Technical Issue,True,False,True,In Progress,txt,form
+feedback_0495,Rohan Kapoor,,,Other,False,False,False,No Action Required,docx,email
+complaint_0496,Aditya Patel,aditya.patel496@example.com,,Service Quality,True,False,True,Open,txt,form
+complaint_0497,Michael Brown,michael.brown497@example.com,+91 94098 80184,Product Defect,True,False,True,Open,docx,email
+complaint_0498,Aditya Clark,aditya.clark498@example.com,+1 880-555-2062,Refund,True,False,True,In Progress,pdf,form
+complaint_0499,Daniel Brown,daniel.brown499@example.com,+91 94394 38773,Refund,True,True,True,Escalated,txt,form
+complaint_0500,Neha Desai,neha.desai500@example.com,(436) 555-1674,Delivery,True,False,True,In Progress,txt,email
+complaint_0501,Rohan Menon,rohan.menon501@example.com,+91 96883 20802,Product Defect,True,False,False,Open,txt,form
+complaint_0502,Pooja Patel,pooja.patel502@example.com,(396) 555-3258,Technical Issue,True,False,False,Open,docx,form
+complaint_0503,Grace Brown,grace.brown503@example.com,9526818051,Refund,True,False,False,Resolved,docx,email
+complaint_0504,Sara Gupta,sara.gupta504@example.com,,Refund,True,True,True,Escalated,docx,form
+complaint_0505,Faisal Singh,faisal.singh505@example.com,+1 982-555-9808,Product Defect,True,True,False,Escalated,txt,email
+complaint_0506,Daniel Khan,daniel.khan506@example.com,+1 266-555-9757,Delivery,True,False,False,Resolved,pdf,form
+complaint_0507,Priya Iyer,priya.iyer507@example.com,+1 491-555-4373,Refund,True,False,True,Resolved,docx,form
+complaint_0508,Olivia Bose,olivia.bose508@example.com,,Refund,True,True,False,Escalated,pdf,form
+complaint_0509,Aarav Thomas,aarav.thomas509@example.com,+1 820-555-5044,Service Quality,True,True,True,Escalated,pdf,form
+complaint_0510,Imran Khan,imran.khan510@example.com,9545659507,Refund,True,False,False,Resolved,txt,form
+complaint_0511,Tanvi Taylor,tanvi.taylor511@example.com,9629878254,Delivery,True,False,True,Open,txt,email
+complaint_0512,Pooja Kapoor,pooja.kapoor512@example.com,,Technical Issue,True,False,False,In Progress,txt,form
+complaint_0513,David Bose,david.bose513@example.com,+91 99985 96117,Refund,True,False,True,Open,docx,form
+feedback_0514,Daniel Iyer,daniel.iyer514@example.com,+91 95476 30119,Other,False,False,False,No Action Required,txt,form
+complaint_0515,Aditya Menon,aditya.menon515@example.com,,Delivery,True,False,False,Resolved,txt,form
+complaint_0516,Aarav Gupta,aarav.gupta516@example.com,+91 94613 22661,Technical Issue,True,False,False,Resolved,pdf,form
+complaint_0517,Michael Nair,michael.nair517@example.com,+91 96842 52384,Refund,True,False,True,Resolved,txt,email
+complaint_0518,Rahul Desai,rahul.desai518@example.com,+1 509-555-9185,Billing,True,False,False,Open,pdf,email
+complaint_0519,Neha Gupta,neha.gupta519@example.com,(883) 555-8899,Billing,True,True,False,Escalated,docx,form
+complaint_0520,Imran Singh,imran.singh520@example.com,9765468920,Billing,True,False,True,Resolved,txt,email
+complaint_0521,Sophia Clark,sophia.clark521@example.com,9398635996,Product Defect,True,False,False,In Progress,txt,email
+complaint_0522,Anita Taylor,anita.taylor522@example.com,9752902881,Delivery,True,False,True,In Progress,txt,email
+complaint_0523,Neha Desai,neha.desai523@example.com,9353736066,Service Quality,True,False,False,Resolved,txt,form
+complaint_0524,Sanjay Bose,sanjay.bose524@example.com,(608) 555-7188,Refund,True,True,False,Escalated,txt,email
+complaint_0525,Sara Patel,sara.patel525@example.com,9693620463,Technical Issue,True,False,True,Resolved,txt,email
+complaint_0526,Grace Kapoor,grace.kapoor526@example.com,9104488833,Billing,True,False,True,Open,docx,form
+complaint_0527,Vikram Das,vikram.das527@example.com,+91 97304 84135,Refund,True,False,False,Resolved,pdf,email
+complaint_0528,Michael Clark,michael.clark528@example.com,+1 236-555-6921,Technical Issue,True,False,True,Open,txt,email
+complaint_0529,Divya Sharma,divya.sharma529@example.com,+91 97297 62122,Technical Issue,True,False,True,In Progress,pdf,email
+complaint_0530,Emily Smith,emily.smith530@example.com,,Billing,True,False,False,In Progress,txt,form
+complaint_0531,Meera Desai,meera.desai531@example.com,+1 738-555-7829,Technical Issue,True,False,True,Resolved,txt,form
+feedback_0532,Rohan Kapoor,,,Other,False,False,False,No Action Required,pdf,email
+complaint_0533,Meera Brown,meera.brown533@example.com,(288) 555-7188,Billing,True,False,True,Resolved,txt,form
+complaint_0534,Meera Kapoor,meera.kapoor534@example.com,+91 97154 89034,Service Quality,True,False,True,Open,txt,form
+complaint_0535,Daniel Khan,daniel.khan535@example.com,(539) 555-2641,Billing,True,True,True,Escalated,docx,form
+complaint_0536,Grace Rao,grace.rao536@example.com,,Technical Issue,True,False,False,Open,docx,email
+complaint_0537,Kavya Johnson,kavya.johnson537@example.com,+91 96707 66087,Delivery,True,False,True,Open,pdf,form
+complaint_0538,Neha Bose,neha.bose538@example.com,(890) 555-9990,Delivery,True,False,False,Resolved,docx,form
+feedback_0539,Michael Wilson,,,Other,False,False,False,No Action Required,docx,email
+complaint_0540,Arjun Taylor,arjun.taylor540@example.com,+1 293-555-6452,Refund,True,False,True,Open,txt,email
+complaint_0541,Michael Singh,michael.singh541@example.com,+91 95767 21492,Billing,True,False,True,Resolved,docx,form
+complaint_0542,Isha Khan,isha.khan542@example.com,,Service Quality,True,False,True,In Progress,docx,form
+complaint_0543,David Thomas,david.thomas543@example.com,,Technical Issue,True,False,True,Open,docx,form
+complaint_0544,Ethan Patel,ethan.patel544@example.com,+1 261-555-6458,Refund,True,False,False,Open,txt,email
+complaint_0545,Daniel Patel,daniel.patel545@example.com,9123156124,Service Quality,True,True,False,Escalated,pdf,form
+complaint_0546,Daniel Nair,daniel.nair546@example.com,+91 95981 69969,Technical Issue,True,False,True,Resolved,docx,form
+complaint_0547,Meera Taylor,meera.taylor547@example.com,9504323699,Delivery,True,False,True,In Progress,txt,email
+complaint_0548,Faisal Smith,faisal.smith548@example.com,9773206644,Technical Issue,True,True,True,Escalated,docx,email
+complaint_0549,Emily Wilson,emily.wilson549@example.com,+91 98596 95237,Delivery,True,False,True,Resolved,pdf,form
+complaint_0550,Grace Reddy,grace.reddy550@example.com,+91 93967 60326,Delivery,True,False,False,Open,docx,form
+complaint_0551,Daniel Verma,daniel.verma551@example.com,+1 266-555-9501,Service Quality,True,False,True,In Progress,pdf,form
+complaint_0552,Aditya Brown,aditya.brown552@example.com,(972) 555-1573,Billing,True,False,False,Open,pdf,email
+complaint_0553,Rahul Rao,rahul.rao553@example.com,(875) 555-9750,Delivery,True,False,False,Resolved,pdf,email
+complaint_0554,Rahul Kapoor,rahul.kapoor554@example.com,9244104747,Service Quality,True,False,False,In Progress,txt,form
+complaint_0555,Sara Reddy,sara.reddy555@example.com,9675422885,Refund,True,False,False,Resolved,txt,form
+complaint_0556,Priya Johnson,priya.johnson556@example.com,(328) 555-9707,Billing,True,False,False,In Progress,txt,form
+complaint_0557,Emily Singh,emily.singh557@example.com,+91 93023 33033,Service Quality,True,False,True,Open,txt,form
+complaint_0558,Lakshmi Khan,lakshmi.khan558@example.com,+1 689-555-3090,Product Defect,True,False,True,Resolved,docx,form
+complaint_0559,Olivia Wilson,olivia.wilson559@example.com,+1 563-555-8678,Service Quality,True,False,False,Resolved,docx,form
+complaint_0560,Manish Desai,manish.desai560@example.com,,Service Quality,True,False,False,Open,pdf,form
+complaint_0561,Daniel Sharma,daniel.sharma561@example.com,+91 97962 80035,Technical Issue,True,True,False,Escalated,pdf,email
+complaint_0562,Vikram Joshi,vikram.joshi562@example.com,(253) 555-7925,Delivery,True,True,True,Escalated,docx,email
+complaint_0563,Imran Bose,imran.bose563@example.com,,Technical Issue,True,False,False,In Progress,docx,form
+complaint_0564,Ananya Sharma,ananya.sharma564@example.com,(506) 555-6798,Billing,True,False,True,Resolved,pdf,form
+complaint_0565,Aarav Thomas,aarav.thomas565@example.com,(432) 555-8711,Delivery,True,True,False,Escalated,docx,form
+complaint_0566,Neha Joshi,neha.joshi566@example.com,+91 96885 36013,Billing,True,False,True,Resolved,pdf,form
+complaint_0567,Olivia Bose,olivia.bose567@example.com,9448845506,Delivery,True,False,False,In Progress,txt,form
+complaint_0568,Anita Taylor,anita.taylor568@example.com,+1 812-555-1131,Delivery,True,True,True,Escalated,docx,email
+complaint_0569,Sanjay Nair,sanjay.nair569@example.com,9815466869,Delivery,True,False,False,Resolved,txt,email
+complaint_0570,Rahul Reddy,rahul.reddy570@example.com,9557739343,Billing,True,False,True,In Progress,txt,email
+complaint_0571,Grace Mehta,grace.mehta571@example.com,,Product Defect,True,True,True,Escalated,txt,form
+complaint_0572,Tanvi Bose,tanvi.bose572@example.com,+91 98059 34227,Product Defect,True,False,True,Open,pdf,form
+complaint_0573,Liam Johnson,liam.johnson573@example.com,,Billing,True,False,True,Open,docx,email
+feedback_0574,Sophia Nair,sophia.nair574@example.com,(509) 555-8769,Other,False,False,False,No Action Required,txt,form
+complaint_0575,Pooja Verma,pooja.verma575@example.com,(660) 555-2923,Delivery,True,False,False,Resolved,txt,form
+complaint_0576,Daniel Bose,daniel.bose576@example.com,+91 93711 67376,Service Quality,True,True,False,Escalated,pdf,form
+complaint_0577,Chloe Wilson,chloe.wilson577@example.com,(511) 555-4609,Product Defect,True,False,True,Open,pdf,form
+complaint_0578,Manish Kapoor,manish.kapoor578@example.com,,Service Quality,True,False,False,Open,txt,form
+complaint_0579,Ananya Singh,ananya.singh579@example.com,(381) 555-5194,Billing,True,False,False,In Progress,docx,form
+complaint_0580,Daniel Thomas,daniel.thomas580@example.com,+1 578-555-3430,Delivery,True,False,False,Resolved,docx,form
+complaint_0581,Imran Iyer,imran.iyer581@example.com,,Billing,True,False,False,Resolved,pdf,form
+feedback_0582,Emily Khan,emily.khan582@example.com,+91 91716 27324,Other,False,False,False,No Action Required,docx,form
+complaint_0583,Aarav Nair,aarav.nair583@example.com,(925) 555-2392,Refund,True,False,True,Resolved,pdf,form
+complaint_0584,Rahul Nair,rahul.nair584@example.com,+91 99381 64432,Refund,True,False,True,Resolved,txt,email
+complaint_0585,Arjun Bose,arjun.bose585@example.com,,Product Defect,True,True,True,Escalated,txt,form
+complaint_0586,Faisal Johnson,faisal.johnson586@example.com,+1 354-555-5940,Service Quality,True,False,True,Open,txt,form
+complaint_0587,Karan Gupta,karan.gupta587@example.com,,Billing,True,False,True,Resolved,txt,form
+complaint_0588,Olivia Johnson,olivia.johnson588@example.com,(342) 555-5028,Delivery,True,True,False,Escalated,pdf,form
+complaint_0589,Sara Singh,sara.singh589@example.com,9118419668,Product Defect,True,False,False,In Progress,docx,email
+complaint_0590,David Thomas,david.thomas590@example.com,+1 449-555-4452,Refund,True,False,True,Resolved,txt,email
+complaint_0591,Vikram Bose,vikram.bose591@example.com,9132411682,Refund,True,True,True,Escalated,txt,email
+complaint_0592,Neha Clark,neha.clark592@example.com,(682) 555-7742,Technical Issue,True,True,True,Escalated,pdf,email
+complaint_0593,Divya Sharma,divya.sharma593@example.com,+1 897-555-8443,Service Quality,True,False,False,Open,docx,form
+feedback_0594,Daniel Johnson,daniel.johnson594@example.com,+1 389-555-2264,Other,False,False,False,No Action Required,pdf,form
+complaint_0595,Anita Joshi,anita.joshi595@example.com,9389823921,Billing,True,False,True,Resolved,txt,form
+complaint_0596,Isha Brown,isha.brown596@example.com,9389016952,Billing,True,False,True,Open,txt,email
+complaint_0597,Daniel Rao,daniel.rao597@example.com,+1 944-555-6830,Refund,True,False,True,Open,docx,form
+complaint_0598,Rahul Patel,rahul.patel598@example.com,+1 281-555-2528,Technical Issue,True,False,False,Resolved,pdf,email
+complaint_0599,Sophia Thomas,sophia.thomas599@example.com,(839) 555-8059,Billing,True,False,True,Open,txt,form
+complaint_0600,Imran Verma,imran.verma600@example.com,+91 99174 22335,Delivery,True,True,True,Escalated,txt,form
+complaint_0601,Grace Reddy,grace.reddy601@example.com,+1 866-555-3301,Billing,True,False,True,Open,pdf,form
+complaint_0602,Lakshmi Joshi,lakshmi.joshi602@example.com,+1 719-555-8374,Product Defect,True,False,False,Open,txt,email
+complaint_0603,Emily Iyer,emily.iyer603@example.com,,Delivery,True,False,False,In Progress,txt,form
+complaint_0604,Isha Khan,isha.khan604@example.com,(551) 555-8967,Refund,True,False,True,Open,pdf,form
+complaint_0605,Emily Mehta,emily.mehta605@example.com,(641) 555-8756,Refund,True,False,True,Resolved,txt,form
+complaint_0606,Olivia Rao,olivia.rao606@example.com,(389) 555-1880,Billing,True,False,False,Open,docx,form
+complaint_0607,Michael Joshi,michael.joshi607@example.com,+1 211-555-4253,Billing,True,False,False,Open,docx,email
+complaint_0608,Aarav Thomas,aarav.thomas608@example.com,,Product Defect,True,False,False,Resolved,pdf,email
+complaint_0609,Meera Mehta,meera.mehta609@example.com,,Technical Issue,True,False,True,In Progress,pdf,email
+complaint_0610,John Sharma,john.sharma610@example.com,(715) 555-3043,Technical Issue,True,True,True,Escalated,pdf,form
+complaint_0611,Michael Joshi,michael.joshi611@example.com,,Delivery,True,True,False,Escalated,txt,email
+feedback_0612,Sara Brown,,,Other,False,False,False,No Action Required,txt,email
+complaint_0613,Chloe Smith,chloe.smith613@example.com,(631) 555-4471,Refund,True,False,True,Open,docx,form
+complaint_0614,Daniel Sharma,daniel.sharma614@example.com,9644989272,Product Defect,True,False,False,Resolved,txt,email
+complaint_0615,John Rao,john.rao615@example.com,(544) 555-3792,Service Quality,True,False,True,Open,docx,email
+complaint_0616,Neha Brown,neha.brown616@example.com,9532845746,Product Defect,True,False,False,In Progress,pdf,form
+complaint_0617,Divya Gupta,divya.gupta617@example.com,+91 91420 67333,Billing,True,False,False,In Progress,docx,email
+complaint_0618,Ananya Iyer,ananya.iyer618@example.com,9418818117,Refund,True,False,False,In Progress,pdf,email
+complaint_0619,Meera Nair,meera.nair619@example.com,+91 92754 28590,Product Defect,True,False,True,Resolved,txt,email
+complaint_0620,Olivia Desai,olivia.desai620@example.com,+91 94445 65038,Delivery,True,False,True,Open,pdf,form
+complaint_0621,Ananya Bose,ananya.bose621@example.com,+91 93595 78386,Technical Issue,True,False,False,Resolved,txt,email
+complaint_0622,Aditya Sharma,aditya.sharma622@example.com,,Technical Issue,True,False,True,In Progress,pdf,form
+complaint_0623,Michael Rao,michael.rao623@example.com,9368535479,Refund,True,False,False,Resolved,docx,form
+complaint_0624,Michael Johnson,michael.johnson624@example.com,(838) 555-2762,Service Quality,True,True,True,Escalated,txt,form
+complaint_0625,Olivia Patel,olivia.patel625@example.com,(608) 555-1490,Billing,True,False,True,Resolved,txt,email
+complaint_0626,Aarav Gupta,aarav.gupta626@example.com,(419) 555-8624,Service Quality,True,False,True,Open,txt,form
+complaint_0627,Olivia Taylor,olivia.taylor627@example.com,(528) 555-4246,Refund,True,False,False,Resolved,txt,form
+feedback_0628,Priya Patel,priya.patel628@example.com,+91 98565 47272,Other,False,False,False,No Action Required,docx,form
+feedback_0629,Faisal Brown,faisal.brown629@example.com,+1 298-555-7800,Other,False,False,False,No Action Required,txt,form
+complaint_0630,Lakshmi Bose,lakshmi.bose630@example.com,+1 506-555-8447,Delivery,True,False,False,Open,docx,form
+complaint_0631,Kavya Iyer,kavya.iyer631@example.com,,Technical Issue,True,False,True,Open,txt,form
+complaint_0632,Divya Thomas,divya.thomas632@example.com,+91 93069 51855,Refund,True,False,False,Open,pdf,form
+complaint_0633,Kavya Desai,kavya.desai633@example.com,(929) 555-2356,Product Defect,True,False,True,In Progress,pdf,form
+complaint_0634,Ethan Nair,ethan.nair634@example.com,(979) 555-6108,Technical Issue,True,True,False,Escalated,docx,form
+complaint_0635,Isha Desai,isha.desai635@example.com,9836872507,Product Defect,True,False,True,Open,txt,form
+complaint_0636,Liam Menon,liam.menon636@example.com,+91 92377 56455,Delivery,True,False,True,Resolved,pdf,form
+complaint_0637,Isha Khan,isha.khan637@example.com,(743) 555-9087,Service Quality,True,True,False,Escalated,txt,form
+complaint_0638,Sanjay Singh,sanjay.singh638@example.com,+1 602-555-7437,Billing,True,False,True,Resolved,docx,email
+complaint_0639,Aarav Nair,aarav.nair639@example.com,,Technical Issue,True,False,True,Resolved,txt,form
+complaint_0640,Rohan Reddy,rohan.reddy640@example.com,9829288603,Billing,True,False,False,In Progress,txt,form
+complaint_0641,Karan Nair,karan.nair641@example.com,(664) 555-9039,Technical Issue,True,True,True,Escalated,txt,email
+complaint_0642,Grace Nair,grace.nair642@example.com,+91 93423 63781,Refund,True,False,True,In Progress,pdf,email
+complaint_0643,Sara Kapoor,sara.kapoor643@example.com,+1 855-555-2768,Product Defect,True,False,True,Open,txt,email
+feedback_0644,Imran Kapoor,imran.kapoor644@example.com,(828) 555-3014,Other,False,False,False,No Action Required,docx,form
+complaint_0645,Arjun Sharma,arjun.sharma645@example.com,9600704573,Technical Issue,True,False,True,Resolved,pdf,form
+complaint_0646,Anita Bose,anita.bose646@example.com,+1 561-555-1010,Billing,True,False,False,Resolved,docx,form
+complaint_0647,Kavya Mehta,kavya.mehta647@example.com,(455) 555-7328,Delivery,True,True,False,Escalated,pdf,form
+complaint_0648,Isha Reddy,isha.reddy648@example.com,9423263148,Product Defect,True,False,False,Resolved,pdf,form
+complaint_0649,David Joshi,david.joshi649@example.com,+1 621-555-8557,Billing,True,False,True,Open,docx,email
+complaint_0650,John Thomas,john.thomas650@example.com,,Refund,True,True,False,Escalated,txt,form
+complaint_0651,Faisal Johnson,faisal.johnson651@example.com,(780) 555-8888,Technical Issue,True,True,False,Escalated,txt,email
+complaint_0652,Karan Verma,karan.verma652@example.com,,Technical Issue,True,False,False,In Progress,pdf,email
+complaint_0653,Vikram Sharma,vikram.sharma653@example.com,,Refund,True,False,True,Resolved,pdf,form
+complaint_0654,Pooja Johnson,pooja.johnson654@example.com,+91 98083 29168,Technical Issue,True,False,False,Resolved,pdf,form
+complaint_0655,John Taylor,john.taylor655@example.com,+1 915-555-2758,Delivery,True,True,True,Escalated,txt,form
+complaint_0656,Sophia Mehta,sophia.mehta656@example.com,,Technical Issue,True,True,True,Escalated,txt,form
+complaint_0657,Vikram Iyer,vikram.iyer657@example.com,(872) 555-6558,Delivery,True,False,False,Open,txt,email
+complaint_0658,Emily Bose,emily.bose658@example.com,9718517117,Technical Issue,True,False,False,Open,pdf,form
+complaint_0659,Kavya Nair,kavya.nair659@example.com,+1 896-555-8805,Product Defect,True,False,False,Open,docx,email
+complaint_0660,Anita Johnson,anita.johnson660@example.com,+91 92194 67872,Product Defect,True,False,True,In Progress,pdf,form
+complaint_0661,Ethan Menon,ethan.menon661@example.com,9316029059,Technical Issue,True,False,False,Resolved,docx,form
+complaint_0662,Faisal Iyer,faisal.iyer662@example.com,+1 395-555-4399,Service Quality,True,False,False,Open,txt,form
+complaint_0663,Neha Rao,neha.rao663@example.com,+91 99170 40221,Billing,True,False,False,In Progress,txt,email
+feedback_0664,Divya Patel,divya.patel664@example.com,9655940297,Other,False,False,False,No Action Required,txt,form
+complaint_0665,Grace Reddy,grace.reddy665@example.com,+91 96538 65234,Product Defect,True,False,False,Resolved,pdf,email
+complaint_0666,Ethan Desai,ethan.desai666@example.com,+91 96666 19275,Delivery,True,False,True,In Progress,pdf,form
+feedback_0667,Imran Singh,imran.singh667@example.com,+91 91431 35712,Other,False,False,False,No Action Required,pdf,form
+complaint_0668,Grace Mehta,grace.mehta668@example.com,,Delivery,True,False,True,Open,txt,email
+complaint_0669,Michael Mehta,michael.mehta669@example.com,+91 91164 39769,Delivery,True,False,False,Open,txt,form
+complaint_0670,Ananya Johnson,ananya.johnson670@example.com,,Refund,True,False,True,In Progress,docx,form
+complaint_0671,Imran Joshi,imran.joshi671@example.com,,Service Quality,True,False,True,Open,pdf,email
+complaint_0672,Aditya Thomas,aditya.thomas672@example.com,9427425973,Technical Issue,True,False,True,In Progress,docx,form
+complaint_0673,Sanjay Reddy,sanjay.reddy673@example.com,(287) 555-1978,Product Defect,True,False,True,Open,txt,form
+complaint_0674,Anita Taylor,anita.taylor674@example.com,(227) 555-6508,Product Defect,True,False,True,Open,pdf,form
+complaint_0675,Emily Clark,emily.clark675@example.com,,Delivery,True,False,True,In Progress,docx,form
+complaint_0676,Sara Singh,sara.singh676@example.com,(546) 555-7465,Billing,True,False,False,In Progress,txt,email
+complaint_0677,Lakshmi Reddy,lakshmi.reddy677@example.com,+1 674-555-1282,Delivery,True,False,False,Resolved,pdf,form
+complaint_0678,Vikram Menon,vikram.menon678@example.com,(466) 555-9108,Refund,True,False,True,Resolved,pdf,form
+complaint_0679,Kavya Mehta,kavya.mehta679@example.com,(464) 555-1264,Technical Issue,True,False,False,Open,pdf,form
+complaint_0680,John Taylor,john.taylor680@example.com,,Billing,True,True,False,Escalated,docx,form
+complaint_0681,John Mehta,john.mehta681@example.com,9734825626,Billing,True,False,False,Resolved,pdf,form
+complaint_0682,Vikram Singh,vikram.singh682@example.com,+1 752-555-2986,Service Quality,True,False,True,Open,docx,form
+complaint_0683,Lakshmi Clark,lakshmi.clark683@example.com,9577823147,Technical Issue,True,False,True,Open,txt,form
+complaint_0684,Kavya Smith,kavya.smith684@example.com,9677260679,Refund,True,False,False,Open,txt,form
+complaint_0685,Isha Iyer,isha.iyer685@example.com,+91 93732 25832,Delivery,True,False,False,Resolved,txt,form
+complaint_0686,Michael Joshi,michael.joshi686@example.com,,Product Defect,True,False,True,Resolved,docx,email
+complaint_0687,Michael Patel,michael.patel687@example.com,9887528569,Refund,True,False,False,Open,pdf,form
+complaint_0688,Meera Singh,meera.singh688@example.com,(250) 555-9481,Service Quality,True,False,True,In Progress,txt,email
+complaint_0689,Aditya Das,aditya.das689@example.com,,Product Defect,True,False,True,Resolved,docx,form
+complaint_0690,Sanjay Thomas,sanjay.thomas690@example.com,9129366972,Service Quality,True,False,True,Open,txt,form
+complaint_0691,Neha Menon,neha.menon691@example.com,+91 92965 68249,Delivery,True,True,False,Escalated,txt,form
+complaint_0692,Lakshmi Iyer,lakshmi.iyer692@example.com,,Technical Issue,True,False,True,Open,txt,email
+complaint_0693,Rahul Brown,rahul.brown693@example.com,9246968057,Service Quality,True,True,True,Escalated,docx,email
+complaint_0694,Isha Brown,isha.brown694@example.com,9103433519,Delivery,True,False,True,Resolved,pdf,form
+complaint_0695,Rohan Patel,rohan.patel695@example.com,(885) 555-8947,Delivery,True,False,False,Open,docx,form
+complaint_0696,Michael Nair,michael.nair696@example.com,(877) 555-2860,Product Defect,True,False,False,In Progress,txt,form
+complaint_0697,Lakshmi Reddy,lakshmi.reddy697@example.com,+1 601-555-8240,Delivery,True,True,True,Escalated,txt,email
+complaint_0698,Kavya Smith,kavya.smith698@example.com,9937037587,Technical Issue,True,False,False,Resolved,docx,form
+complaint_0699,Anita Rao,anita.rao699@example.com,,Service Quality,True,True,False,Escalated,txt,form
+complaint_0700,Priya Rao,priya.rao700@example.com,+1 697-555-1692,Refund,True,False,True,Resolved,txt,email
+feedback_0701,Sanjay Desai,,,Other,False,False,False,No Action Required,txt,email
+complaint_0702,Daniel Kapoor,daniel.kapoor702@example.com,(532) 555-7965,Service Quality,True,False,True,Open,pdf,email
+complaint_0703,Michael Desai,michael.desai703@example.com,+1 775-555-5563,Delivery,True,False,False,Resolved,docx,email
+complaint_0704,Sophia Singh,sophia.singh704@example.com,+91 97510 40423,Delivery,True,True,True,Escalated,txt,email
+complaint_0705,Ethan Smith,ethan.smith705@example.com,9532927410,Service Quality,True,False,False,Open,txt,form
+complaint_0706,Aarav Reddy,aarav.reddy706@example.com,+1 759-555-9188,Product Defect,True,False,True,Open,docx,form
+complaint_0707,Vikram Khan,vikram.khan707@example.com,+91 93655 78149,Technical Issue,True,False,True,Resolved,docx,form
+feedback_0708,Olivia Khan,,,Other,False,False,False,No Action Required,pdf,email
+complaint_0709,John Smith,john.smith709@example.com,,Service Quality,True,False,True,In Progress,docx,email
+complaint_0710,Liam Wilson,liam.wilson710@example.com,+91 96205 64565,Refund,True,False,False,Resolved,pdf,form
+complaint_0711,Divya Desai,divya.desai711@example.com,,Technical Issue,True,False,False,Resolved,txt,form
+complaint_0712,Isha Desai,isha.desai712@example.com,+91 94546 46698,Refund,True,False,True,Resolved,txt,form
+complaint_0713,Grace Kapoor,grace.kapoor713@example.com,,Billing,True,False,True,Open,docx,form
+complaint_0714,Grace Gupta,grace.gupta714@example.com,+91 94944 83419,Delivery,True,True,True,Escalated,txt,form
+complaint_0715,Sanjay Wilson,sanjay.wilson715@example.com,+1 774-555-8235,Delivery,True,False,False,In Progress,docx,email
+complaint_0716,Michael Kapoor,michael.kapoor716@example.com,9510660521,Product Defect,True,False,True,Resolved,txt,form
+complaint_0717,Sanjay Mehta,sanjay.mehta717@example.com,+1 608-555-1719,Technical Issue,True,False,False,Open,docx,email
+complaint_0718,David Bose,david.bose718@example.com,+91 91625 58435,Billing,True,False,True,In Progress,pdf,form
+complaint_0719,Sanjay Kapoor,sanjay.kapoor719@example.com,,Product Defect,True,False,False,Open,docx,form
+complaint_0720,Sanjay Desai,sanjay.desai720@example.com,+91 95514 89761,Refund,True,False,True,In Progress,pdf,form
+complaint_0721,Sara Nair,sara.nair721@example.com,9883348757,Billing,True,False,True,Resolved,docx,form
+complaint_0722,Isha Clark,isha.clark722@example.com,9433382948,Billing,True,True,True,Escalated,docx,form
+complaint_0723,Pooja Wilson,pooja.wilson723@example.com,+91 99026 56550,Service Quality,True,True,True,Escalated,pdf,form
+complaint_0724,Tanvi Kapoor,tanvi.kapoor724@example.com,(293) 555-9409,Refund,True,False,False,Resolved,pdf,email
+complaint_0725,Lakshmi Joshi,lakshmi.joshi725@example.com,+91 96281 23711,Technical Issue,True,True,True,Escalated,txt,email
+complaint_0726,Divya Menon,divya.menon726@example.com,+91 98192 90820,Delivery,True,False,False,In Progress,txt,form
+complaint_0727,Kavya Rao,kavya.rao727@example.com,+1 476-555-7565,Service Quality,True,False,False,Resolved,pdf,form
+complaint_0728,Ananya Menon,ananya.menon728@example.com,+1 201-555-3416,Refund,True,False,True,Open,txt,form
+complaint_0729,Aarav Bose,aarav.bose729@example.com,+91 98713 82067,Technical Issue,True,True,False,Escalated,docx,email
+complaint_0730,Neha Gupta,neha.gupta730@example.com,9529371703,Product Defect,True,False,False,Open,docx,email
+complaint_0731,Rohan Singh,rohan.singh731@example.com,(714) 555-1026,Service Quality,True,False,True,In Progress,pdf,form
+complaint_0732,Michael Thomas,michael.thomas732@example.com,+1 892-555-8875,Billing,True,False,True,Resolved,docx,form
+complaint_0733,Daniel Sharma,daniel.sharma733@example.com,,Service Quality,True,True,True,Escalated,docx,form
+complaint_0734,Arjun Johnson,arjun.johnson734@example.com,,Delivery,True,False,False,Open,txt,form
+complaint_0735,Pooja Kapoor,pooja.kapoor735@example.com,,Delivery,True,False,True,Resolved,txt,email
+complaint_0736,Tanvi Sharma,tanvi.sharma736@example.com,9414863712,Product Defect,True,True,True,Escalated,docx,form
+complaint_0737,Rohan Desai,rohan.desai737@example.com,9880382037,Refund,True,False,False,In Progress,docx,form
+complaint_0738,Rahul Desai,rahul.desai738@example.com,+91 93404 89869,Technical Issue,True,False,True,In Progress,pdf,form
+complaint_0739,Sara Das,sara.das739@example.com,9712993971,Product Defect,True,False,True,Open,pdf,email
+complaint_0740,Rohan Reddy,rohan.reddy740@example.com,+91 97531 33758,Technical Issue,True,False,True,Resolved,txt,form
+complaint_0741,Meera Singh,meera.singh741@example.com,(427) 555-2044,Service Quality,True,False,False,Resolved,txt,form
+complaint_0742,David Clark,david.clark742@example.com,9822613163,Delivery,True,False,False,Resolved,docx,form
+complaint_0743,Sophia Taylor,sophia.taylor743@example.com,9770941214,Service Quality,True,False,False,Resolved,pdf,email
+complaint_0744,Emily Verma,emily.verma744@example.com,+91 92588 61871,Refund,True,False,False,Resolved,docx,email
+complaint_0745,Ananya Kapoor,ananya.kapoor745@example.com,(528) 555-6950,Technical Issue,True,False,False,Resolved,docx,form
+complaint_0746,Tanvi Sharma,tanvi.sharma746@example.com,(982) 555-8602,Technical Issue,True,False,False,Resolved,pdf,email
+complaint_0747,Chloe Desai,chloe.desai747@example.com,+1 224-555-6325,Service Quality,True,False,True,Resolved,txt,email
+complaint_0748,Divya Menon,divya.menon748@example.com,9288131372,Delivery,True,False,True,Open,pdf,form
+complaint_0749,Manish Iyer,manish.iyer749@example.com,+91 96427 30875,Refund,True,True,False,Escalated,pdf,form
+complaint_0750,Olivia Reddy,olivia.reddy750@example.com,+91 99751 13109,Delivery,True,True,False,Escalated,txt,email
+complaint_0751,Chloe Brown,chloe.brown751@example.com,+1 328-555-2697,Refund,True,False,True,Open,txt,form
+complaint_0752,Vikram Menon,vikram.menon752@example.com,+1 971-555-5009,Product Defect,True,True,False,Escalated,pdf,form
+complaint_0753,Priya Singh,priya.singh753@example.com,(931) 555-5771,Product Defect,True,False,True,Open,docx,form
+complaint_0754,Emily Reddy,emily.reddy754@example.com,+91 94467 86445,Product Defect,True,False,False,Resolved,pdf,email
+complaint_0755,Ananya Brown,ananya.brown755@example.com,(736) 555-7133,Delivery,True,False,False,Open,txt,form
+complaint_0756,Aditya Singh,aditya.singh756@example.com,+91 94226 56727,Delivery,True,True,False,Escalated,pdf,form
+complaint_0757,Sara Mehta,sara.mehta757@example.com,9362736302,Product Defect,True,False,True,Open,docx,form
+complaint_0758,Isha Clark,isha.clark758@example.com,+91 93171 78492,Product Defect,True,False,True,Resolved,txt,email
+complaint_0759,Isha Bose,isha.bose759@example.com,+91 98799 35873,Billing,True,False,False,In Progress,txt,email
+complaint_0760,Isha Smith,isha.smith760@example.com,+1 201-555-5124,Delivery,True,False,False,In Progress,txt,email
+complaint_0761,Faisal Reddy,faisal.reddy761@example.com,,Billing,True,False,True,Open,pdf,form
+complaint_0762,Meera Menon,meera.menon762@example.com,9307871584,Billing,True,False,False,Open,txt,form
+complaint_0763,Lakshmi Iyer,lakshmi.iyer763@example.com,+1 376-555-3587,Service Quality,True,False,False,In Progress,pdf,email
+complaint_0764,Karan Patel,karan.patel764@example.com,,Delivery,True,True,True,Escalated,pdf,form
+complaint_0765,Sanjay Sharma,sanjay.sharma765@example.com,9323992251,Technical Issue,True,False,True,Open,pdf,form
+complaint_0766,Sophia Reddy,sophia.reddy766@example.com,9272247459,Product Defect,True,False,False,Open,docx,email
+complaint_0767,Emily Mehta,emily.mehta767@example.com,,Product Defect,True,True,True,Escalated,docx,form
+complaint_0768,Imran Smith,imran.smith768@example.com,+91 98180 42142,Product Defect,True,False,True,In Progress,pdf,email
+complaint_0769,John Menon,john.menon769@example.com,9297718851,Product Defect,True,True,True,Escalated,txt,email
+complaint_0770,Neha Nair,neha.nair770@example.com,+1 606-555-8968,Billing,True,False,True,Open,pdf,form
+feedback_0771,Faisal Brown,,,Other,False,False,False,No Action Required,docx,email
+complaint_0772,David Johnson,david.johnson772@example.com,,Billing,True,False,True,Open,txt,email
+complaint_0773,Rohan Brown,rohan.brown773@example.com,+1 741-555-8084,Billing,True,True,False,Escalated,txt,form
+complaint_0774,David Brown,david.brown774@example.com,(933) 555-3500,Refund,True,False,True,Open,docx,email
+complaint_0775,Ananya Desai,ananya.desai775@example.com,,Refund,True,True,True,Escalated,txt,email
+complaint_0776,Emily Sharma,emily.sharma776@example.com,9508469182,Billing,True,True,True,Escalated,txt,email
+complaint_0777,Liam Nair,liam.nair777@example.com,9229233762,Delivery,True,False,True,Open,pdf,form
+complaint_0778,Priya Sharma,priya.sharma778@example.com,+1 610-555-2639,Product Defect,True,True,True,Escalated,docx,form
+complaint_0779,Grace Sharma,grace.sharma779@example.com,(948) 555-6296,Billing,True,False,True,Resolved,docx,email
+complaint_0780,Aditya Clark,aditya.clark780@example.com,(833) 555-7797,Refund,True,True,False,Escalated,docx,form
+complaint_0781,Ethan Kapoor,ethan.kapoor781@example.com,(472) 555-6260,Billing,True,False,False,Open,docx,email
+complaint_0782,Emily Johnson,emily.johnson782@example.com,9269836515,Billing,True,False,False,Resolved,docx,form
+complaint_0783,Imran Bose,imran.bose783@example.com,,Technical Issue,True,False,False,In Progress,txt,form
+complaint_0784,Sara Clark,sara.clark784@example.com,+1 490-555-2724,Refund,True,False,False,Resolved,pdf,form
+complaint_0785,Michael Joshi,michael.joshi785@example.com,+91 97308 92821,Billing,True,False,True,Open,txt,email
+complaint_0786,Grace Bose,grace.bose786@example.com,9775075356,Service Quality,True,True,False,Escalated,txt,form
+complaint_0787,Pooja Gupta,pooja.gupta787@example.com,+1 763-555-8476,Technical Issue,True,False,False,Resolved,pdf,form
+complaint_0788,Arjun Verma,arjun.verma788@example.com,,Product Defect,True,True,True,Escalated,txt,email
+complaint_0789,Priya Kapoor,priya.kapoor789@example.com,(739) 555-3486,Service Quality,True,False,False,Open,txt,email
+complaint_0790,Divya Brown,divya.brown790@example.com,,Technical Issue,True,False,True,Resolved,txt,form
+complaint_0791,Lakshmi Thomas,lakshmi.thomas791@example.com,(201) 555-2226,Product Defect,True,False,False,Open,txt,email
+complaint_0792,Karan Bose,karan.bose792@example.com,9520088892,Refund,True,False,False,In Progress,txt,email
+complaint_0793,Karan Kapoor,karan.kapoor793@example.com,(979) 555-6365,Billing,True,False,True,In Progress,pdf,email
+complaint_0794,Karan Desai,karan.desai794@example.com,(479) 555-1671,Delivery,True,False,False,Open,docx,form
+complaint_0795,Sara Clark,sara.clark795@example.com,,Technical Issue,True,False,False,Open,docx,form
+complaint_0796,Olivia Taylor,olivia.taylor796@example.com,(286) 555-1211,Billing,True,False,False,Open,txt,form
+complaint_0797,Liam Taylor,liam.taylor797@example.com,+91 92615 85448,Billing,True,False,False,Resolved,pdf,form
+complaint_0798,Daniel Brown,daniel.brown798@example.com,+1 886-555-1420,Refund,True,False,True,In Progress,pdf,form
+complaint_0799,Ananya Singh,ananya.singh799@example.com,+91 96316 70057,Technical Issue,True,False,True,Open,txt,form
+complaint_0800,Sara Gupta,sara.gupta800@example.com,9439875950,Product Defect,True,False,False,Resolved,txt,email
+complaint_0801,Ananya Gupta,ananya.gupta801@example.com,,Refund,True,True,False,Escalated,pdf,email
+complaint_0802,Rohan Khan,rohan.khan802@example.com,+91 94254 22237,Billing,True,False,True,Open,txt,form
+complaint_0803,Sara Gupta,sara.gupta803@example.com,+1 242-555-5028,Service Quality,True,False,True,Resolved,docx,form
+complaint_0804,Aarav Patel,aarav.patel804@example.com,+91 98917 67534,Delivery,True,False,False,In Progress,docx,email
+complaint_0805,Pooja Wilson,pooja.wilson805@example.com,(470) 555-8066,Product Defect,True,True,False,Escalated,txt,email
+complaint_0806,Neha Nair,neha.nair806@example.com,+1 749-555-6136,Billing,True,False,False,Open,docx,form
+complaint_0807,Sophia Bose,sophia.bose807@example.com,+91 93807 12898,Service Quality,True,True,True,Escalated,txt,form
+complaint_0808,Priya Wilson,priya.wilson808@example.com,+1 922-555-3184,Delivery,True,False,True,Resolved,docx,email
+complaint_0809,Lakshmi Sharma,lakshmi.sharma809@example.com,+91 96871 86997,Billing,True,False,False,Open,txt,email
+complaint_0810,Rohan Sharma,rohan.sharma810@example.com,+1 947-555-2957,Product Defect,True,False,True,Resolved,txt,email
+complaint_0811,Rohan Wilson,rohan.wilson811@example.com,(712) 555-2486,Refund,True,False,False,Resolved,docx,form
+complaint_0812,Anita Taylor,anita.taylor812@example.com,,Service Quality,True,False,True,Resolved,docx,form
+complaint_0813,Ethan Iyer,ethan.iyer813@example.com,,Service Quality,True,True,False,Escalated,txt,form
+complaint_0814,Arjun Patel,arjun.patel814@example.com,+91 96718 99526,Refund,True,False,True,In Progress,txt,email
+complaint_0815,Emily Menon,emily.menon815@example.com,+91 96543 42272,Product Defect,True,False,True,Resolved,pdf,email
+complaint_0816,Meera Rao,meera.rao816@example.com,(740) 555-9715,Service Quality,True,True,True,Escalated,docx,form
+feedback_0817,Sara Bose,sara.bose817@example.com,+91 96267 83564,Other,False,False,False,No Action Required,docx,form
+complaint_0818,Anita Rao,anita.rao818@example.com,9195764351,Product Defect,True,False,False,Open,txt,form
+complaint_0819,Chloe Rao,chloe.rao819@example.com,(898) 555-1732,Refund,True,False,True,Resolved,pdf,form
+feedback_0820,Arjun Patel,,,Other,False,False,False,No Action Required,docx,email
+complaint_0821,Daniel Mehta,daniel.mehta821@example.com,9767613742,Technical Issue,True,False,False,Resolved,pdf,email
+complaint_0822,Olivia Khan,olivia.khan822@example.com,9976951400,Delivery,True,False,False,Resolved,txt,email
+complaint_0823,Arjun Iyer,arjun.iyer823@example.com,+1 269-555-4004,Service Quality,True,True,True,Escalated,txt,email
+complaint_0824,Isha Desai,isha.desai824@example.com,+1 406-555-3082,Service Quality,True,False,True,Open,txt,email
+complaint_0825,Manish Das,manish.das825@example.com,+1 957-555-3338,Delivery,True,False,False,In Progress,txt,form
+feedback_0826,Isha Brown,isha.brown826@example.com,+1 357-555-5780,Other,False,False,False,No Action Required,txt,form
+complaint_0827,Sophia Sharma,sophia.sharma827@example.com,+91 95026 88860,Service Quality,True,False,True,Resolved,pdf,form
+feedback_0828,Lakshmi Joshi,lakshmi.joshi828@example.com,+91 94828 10773,Other,False,False,False,No Action Required,txt,form
+feedback_0829,Kavya Brown,,,Other,False,False,False,No Action Required,txt,email
+complaint_0830,Emily Menon,emily.menon830@example.com,9833238075,Delivery,True,False,False,In Progress,txt,form
+complaint_0831,Emily Reddy,emily.reddy831@example.com,(958) 555-1343,Delivery,True,False,True,Open,txt,form
+complaint_0832,Daniel Das,daniel.das832@example.com,+1 952-555-8410,Delivery,True,False,True,Open,pdf,form
+complaint_0833,Isha Clark,isha.clark833@example.com,(675) 555-9981,Delivery,True,True,True,Escalated,pdf,form
+complaint_0834,Aditya Gupta,aditya.gupta834@example.com,9808295367,Delivery,True,False,False,Open,pdf,form
+complaint_0835,Daniel Smith,daniel.smith835@example.com,9261794917,Delivery,True,True,False,Escalated,docx,email
+complaint_0836,Rahul Taylor,rahul.taylor836@example.com,+91 92404 12813,Billing,True,False,False,Open,txt,email
+complaint_0837,Imran Desai,imran.desai837@example.com,(798) 555-8317,Delivery,True,True,True,Escalated,docx,form
+complaint_0838,Olivia Iyer,olivia.iyer838@example.com,+1 917-555-5607,Technical Issue,True,False,False,Open,docx,form
+complaint_0839,Divya Sharma,divya.sharma839@example.com,,Delivery,True,False,False,Open,txt,email
+complaint_0840,Imran Taylor,imran.taylor840@example.com,,Technical Issue,True,False,True,Resolved,pdf,form
+complaint_0841,Pooja Kapoor,pooja.kapoor841@example.com,+91 99021 51755,Refund,True,False,True,Resolved,docx,form
+feedback_0842,Faisal Verma,faisal.verma842@example.com,+91 91314 49676,Other,False,False,False,No Action Required,txt,form
+complaint_0843,Sanjay Wilson,sanjay.wilson843@example.com,(725) 555-7955,Delivery,True,False,False,Open,txt,form
+feedback_0844,Chloe Nair,chloe.nair844@example.com,9965679279,Other,False,False,False,No Action Required,txt,form
+complaint_0845,Manish Desai,manish.desai845@example.com,+91 91220 54713,Service Quality,True,False,False,Resolved,docx,form
+complaint_0846,Aarav Das,aarav.das846@example.com,9325720976,Billing,True,False,False,Open,docx,email
+complaint_0847,Rohan Bose,rohan.bose847@example.com,+91 98250 34238,Service Quality,True,False,True,Resolved,pdf,email
+complaint_0848,Isha Iyer,isha.iyer848@example.com,9274400989,Delivery,True,False,True,In Progress,txt,form
+feedback_0849,Tanvi Iyer,,,Other,False,False,False,No Action Required,pdf,email
+complaint_0850,Sophia Sharma,sophia.sharma850@example.com,+91 96216 87088,Product Defect,True,False,True,In Progress,pdf,form
+complaint_0851,Isha Singh,isha.singh851@example.com,,Delivery,True,False,True,Open,txt,form
+complaint_0852,Emily Brown,emily.brown852@example.com,(215) 555-8116,Technical Issue,True,False,True,Open,txt,form
+complaint_0853,Imran Verma,imran.verma853@example.com,9622412731,Service Quality,True,False,False,Open,txt,email
+complaint_0854,Lakshmi Wilson,lakshmi.wilson854@example.com,,Service Quality,True,False,True,Open,txt,email
+complaint_0855,Michael Johnson,michael.johnson855@example.com,,Product Defect,True,True,True,Escalated,pdf,form
+complaint_0856,Kavya Gupta,kavya.gupta856@example.com,+1 488-555-6582,Service Quality,True,False,False,Open,docx,form
+complaint_0857,Ethan Smith,ethan.smith857@example.com,+91 96135 76972,Billing,True,True,True,Escalated,docx,email
+complaint_0858,Vikram Menon,vikram.menon858@example.com,9949632125,Product Defect,True,False,True,Open,txt,form
+complaint_0859,Lakshmi Bose,lakshmi.bose859@example.com,9984909762,Technical Issue,True,False,False,Resolved,txt,email
+complaint_0860,Aarav Patel,aarav.patel860@example.com,,Billing,True,False,True,Resolved,pdf,form
+complaint_0861,Lakshmi Nair,lakshmi.nair861@example.com,+1 483-555-4240,Technical Issue,True,False,True,In Progress,txt,form
+feedback_0862,Emily Verma,,,Other,False,False,False,No Action Required,docx,email
+complaint_0863,Tanvi Gupta,tanvi.gupta863@example.com,+91 99383 17321,Technical Issue,True,False,True,Open,pdf,form
+complaint_0864,Faisal Desai,faisal.desai864@example.com,+91 99068 62502,Service Quality,True,False,False,Resolved,txt,form
+complaint_0865,Priya Mehta,priya.mehta865@example.com,9613992947,Billing,True,False,False,Resolved,pdf,email
+feedback_0866,Tanvi Bose,tanvi.bose866@example.com,+1 764-555-2113,Other,False,False,False,No Action Required,txt,form
+complaint_0867,Ananya Wilson,ananya.wilson867@example.com,(722) 555-3689,Delivery,True,False,False,Resolved,txt,form
+complaint_0868,Lakshmi Reddy,lakshmi.reddy868@example.com,(663) 555-1472,Delivery,True,False,True,In Progress,docx,form
+complaint_0869,Imran Wilson,imran.wilson869@example.com,(570) 555-8598,Billing,True,False,False,In Progress,txt,form
+complaint_0870,Lakshmi Menon,lakshmi.menon870@example.com,,Delivery,True,False,False,In Progress,pdf,email
+complaint_0871,Aarav Patel,aarav.patel871@example.com,9204402785,Billing,True,True,False,Escalated,pdf,form
+complaint_0872,Imran Thomas,imran.thomas872@example.com,9229198005,Technical Issue,True,False,True,Open,pdf,email
+feedback_0873,Sanjay Reddy,,,Other,False,False,False,No Action Required,txt,email
+complaint_0874,Michael Menon,michael.menon874@example.com,+91 91721 96063,Billing,True,False,False,Open,pdf,form
+complaint_0875,Rahul Smith,rahul.smith875@example.com,+1 773-555-9004,Refund,True,False,True,Open,pdf,form
+complaint_0876,Karan Gupta,karan.gupta876@example.com,(617) 555-3850,Service Quality,True,True,False,Escalated,docx,email
+complaint_0877,Olivia Joshi,olivia.joshi877@example.com,,Product Defect,True,False,False,Open,txt,form
+complaint_0878,Divya Smith,divya.smith878@example.com,9985499313,Technical Issue,True,True,False,Escalated,pdf,form
+complaint_0879,Kavya Taylor,kavya.taylor879@example.com,(701) 555-2915,Product Defect,True,False,False,Open,txt,form
+complaint_0880,Karan Wilson,karan.wilson880@example.com,9869015924,Billing,True,False,True,Open,txt,email
+complaint_0881,Aditya Verma,aditya.verma881@example.com,9125238967,Billing,True,False,False,Resolved,pdf,form
+complaint_0882,Aarav Wilson,aarav.wilson882@example.com,,Refund,True,True,False,Escalated,txt,form
+complaint_0883,Meera Das,meera.das883@example.com,(902) 555-9033,Billing,True,True,True,Escalated,docx,form
+complaint_0884,Emily Clark,emily.clark884@example.com,+1 236-555-6289,Product Defect,True,False,True,In Progress,pdf,form
+complaint_0885,Chloe Iyer,chloe.iyer885@example.com,+1 749-555-1798,Product Defect,True,False,True,In Progress,txt,form
+complaint_0886,Isha Bose,isha.bose886@example.com,+91 97345 95704,Refund,True,False,True,Open,docx,email
+complaint_0887,Sophia Wilson,sophia.wilson887@example.com,+91 92663 31552,Refund,True,False,True,Resolved,pdf,form
+complaint_0888,Meera Das,meera.das888@example.com,,Billing,True,False,True,Resolved,docx,email
+complaint_0889,Divya Desai,divya.desai889@example.com,,Technical Issue,True,False,True,Open,pdf,email
+complaint_0890,Rahul Singh,rahul.singh890@example.com,(337) 555-7401,Billing,True,True,False,Escalated,txt,form
+complaint_0891,Aditya Kapoor,aditya.kapoor891@example.com,+1 691-555-4508,Billing,True,False,False,Resolved,pdf,email
+complaint_0892,Divya Singh,divya.singh892@example.com,+1 841-555-6926,Refund,True,False,False,Open,txt,form
+complaint_0893,Sophia Johnson,sophia.johnson893@example.com,9903812257,Refund,True,True,True,Escalated,txt,form
+complaint_0894,Sara Wilson,sara.wilson894@example.com,9929914461,Technical Issue,True,False,True,Resolved,txt,email
+complaint_0895,Lakshmi Patel,lakshmi.patel895@example.com,+1 724-555-8991,Delivery,True,False,True,Open,pdf,email
+complaint_0896,Vikram Reddy,vikram.reddy896@example.com,(496) 555-9413,Refund,True,True,False,Escalated,docx,form
+complaint_0897,Pooja Johnson,pooja.johnson897@example.com,9924970932,Service Quality,True,False,True,Open,pdf,email
+complaint_0898,Liam Iyer,liam.iyer898@example.com,(854) 555-5047,Refund,True,False,True,In Progress,docx,email
+complaint_0899,Faisal Thomas,faisal.thomas899@example.com,+91 95137 26309,Delivery,True,False,True,Open,pdf,form
+complaint_0900,Olivia Kapoor,olivia.kapoor900@example.com,+1 844-555-9020,Service Quality,True,False,True,Resolved,docx,form
+complaint_0901,Meera Verma,meera.verma901@example.com,9941674691,Billing,True,False,True,Open,txt,form
+complaint_0902,Manish Singh,manish.singh902@example.com,(766) 555-6792,Refund,True,False,False,Resolved,pdf,form
+complaint_0903,Ethan Nair,ethan.nair903@example.com,+1 427-555-4965,Delivery,True,False,True,In Progress,pdf,form
+complaint_0904,Aditya Singh,aditya.singh904@example.com,+91 97693 68213,Delivery,True,False,False,Resolved,pdf,email
+complaint_0905,Lakshmi Sharma,lakshmi.sharma905@example.com,+1 653-555-4366,Product Defect,True,False,False,Resolved,pdf,form
+complaint_0906,Emily Johnson,emily.johnson906@example.com,+91 94998 94603,Technical Issue,True,False,True,Resolved,pdf,form
+complaint_0907,Ananya Singh,ananya.singh907@example.com,(691) 555-3590,Refund,True,False,True,Resolved,docx,form
+feedback_0908,Anita Reddy,anita.reddy908@example.com,(664) 555-3441,Other,False,False,False,No Action Required,docx,form
+complaint_0909,Olivia Patel,olivia.patel909@example.com,,Service Quality,True,False,False,Resolved,docx,form
+complaint_0910,Vikram Nair,vikram.nair910@example.com,,Billing,True,False,True,Open,txt,form
+complaint_0911,Chloe Rao,chloe.rao911@example.com,+1 339-555-3736,Billing,True,True,False,Escalated,txt,form
+complaint_0912,Manish Iyer,manish.iyer912@example.com,+91 92098 59469,Refund,True,False,False,Resolved,pdf,email
+complaint_0913,Ananya Johnson,ananya.johnson913@example.com,+1 970-555-5119,Service Quality,True,False,True,Open,docx,form
+complaint_0914,Emily Patel,emily.patel914@example.com,(699) 555-4255,Billing,True,False,False,Resolved,txt,form
+complaint_0915,Daniel Menon,daniel.menon915@example.com,,Refund,True,True,False,Escalated,txt,email
+complaint_0916,David Khan,david.khan916@example.com,,Product Defect,True,False,False,Open,txt,form
+complaint_0917,Meera Thomas,meera.thomas917@example.com,(262) 555-1404,Service Quality,True,False,True,Resolved,pdf,form
+complaint_0918,Arjun Menon,arjun.menon918@example.com,+1 982-555-9420,Billing,True,False,True,In Progress,pdf,email
+complaint_0919,Isha Desai,isha.desai919@example.com,(604) 555-4608,Billing,True,False,True,Resolved,docx,email
+feedback_0920,Pooja Kapoor,,,Other,False,False,False,No Action Required,txt,email
+feedback_0921,Ethan Nair,ethan.nair921@example.com,,Other,False,False,False,No Action Required,pdf,form
+complaint_0922,Lakshmi Rao,lakshmi.rao922@example.com,,Refund,True,False,True,Open,docx,form
+complaint_0923,Meera Thomas,meera.thomas923@example.com,9367080413,Delivery,True,False,True,Open,txt,form
+complaint_0924,Vikram Gupta,vikram.gupta924@example.com,+91 98137 63205,Delivery,True,False,False,Resolved,docx,form
+complaint_0925,Daniel Das,daniel.das925@example.com,(450) 555-3701,Product Defect,True,False,True,Resolved,txt,email
+complaint_0926,Sara Wilson,sara.wilson926@example.com,+91 91034 71762,Refund,True,False,False,Resolved,txt,form
+feedback_0927,Rahul Johnson,,,Other,False,False,False,No Action Required,pdf,email
+complaint_0928,Tanvi Johnson,tanvi.johnson928@example.com,+91 95660 28168,Billing,True,True,False,Escalated,pdf,form
+complaint_0929,Faisal Taylor,faisal.taylor929@example.com,+1 664-555-6877,Service Quality,True,True,False,Escalated,txt,email
+complaint_0930,Manish Menon,manish.menon930@example.com,9139511177,Billing,True,False,False,Resolved,txt,email
+complaint_0931,Lakshmi Smith,lakshmi.smith931@example.com,+1 646-555-7715,Billing,True,False,False,Open,txt,form
+complaint_0932,Emily Iyer,emily.iyer932@example.com,+1 875-555-7512,Technical Issue,True,False,False,Open,pdf,email
+complaint_0933,Rohan Sharma,rohan.sharma933@example.com,9369080108,Delivery,True,False,False,Resolved,docx,email
+feedback_0934,Rohan Das,rohan.das934@example.com,+91 96910 54952,Other,False,False,False,No Action Required,pdf,form
+complaint_0935,Aditya Thomas,aditya.thomas935@example.com,(744) 555-7401,Service Quality,True,False,False,Open,docx,form
+complaint_0936,Rahul Patel,rahul.patel936@example.com,+1 804-555-2028,Delivery,True,False,False,Open,txt,form
+complaint_0937,Rahul Singh,rahul.singh937@example.com,(605) 555-5347,Billing,True,False,True,In Progress,txt,form
+complaint_0938,Priya Rao,priya.rao938@example.com,,Delivery,True,False,False,Open,txt,email
+complaint_0939,Rohan Verma,rohan.verma939@example.com,+91 98036 20443,Product Defect,True,False,True,In Progress,pdf,form
+complaint_0940,Michael Kapoor,michael.kapoor940@example.com,,Product Defect,True,False,False,Open,txt,email
+complaint_0941,Sanjay Iyer,sanjay.iyer941@example.com,+1 546-555-2989,Service Quality,True,False,True,Open,txt,email
+complaint_0942,Rohan Khan,rohan.khan942@example.com,(943) 555-1298,Service Quality,True,False,True,Open,pdf,form
+complaint_0943,Faisal Khan,faisal.khan943@example.com,+1 307-555-9395,Delivery,True,False,False,Resolved,docx,email
+complaint_0944,David Khan,david.khan944@example.com,(404) 555-1687,Billing,True,True,True,Escalated,txt,form
+complaint_0945,David Desai,david.desai945@example.com,+91 99528 83585,Billing,True,False,True,In Progress,pdf,email
+feedback_0946,Michael Patel,michael.patel946@example.com,,Other,False,False,False,No Action Required,txt,form
+complaint_0947,Sanjay Gupta,sanjay.gupta947@example.com,,Billing,True,True,True,Escalated,docx,form
+complaint_0948,Meera Joshi,meera.joshi948@example.com,(987) 555-6468,Product Defect,True,False,False,Open,txt,form
+complaint_0949,Imran Nair,imran.nair949@example.com,,Billing,True,False,True,In Progress,txt,form
+complaint_0950,Daniel Verma,daniel.verma950@example.com,9734424489,Service Quality,True,False,True,Open,docx,email
+complaint_0951,Priya Bose,priya.bose951@example.com,9281859204,Technical Issue,True,False,True,Open,docx,form
+complaint_0952,Michael Kapoor,michael.kapoor952@example.com,+1 398-555-9647,Product Defect,True,True,False,Escalated,docx,form
+complaint_0953,Ethan Sharma,ethan.sharma953@example.com,+1 805-555-4132,Technical Issue,True,False,False,Resolved,txt,email
+feedback_0954,Rahul Clark,rahul.clark954@example.com,,Other,False,False,False,No Action Required,pdf,form
+complaint_0955,Aarav Das,aarav.das955@example.com,9580042598,Refund,True,False,False,Resolved,txt,form
+complaint_0956,Aditya Khan,aditya.khan956@example.com,9626040433,Delivery,True,False,True,Open,docx,form
+complaint_0957,Aditya Das,aditya.das957@example.com,(345) 555-5643,Product Defect,True,False,False,Resolved,pdf,email
+complaint_0958,Grace Khan,grace.khan958@example.com,,Refund,True,False,True,Resolved,docx,form
+complaint_0959,Liam Reddy,liam.reddy959@example.com,,Product Defect,True,False,False,Open,txt,form
+feedback_0960,Ethan Rao,ethan.rao960@example.com,+91 96363 82597,Other,False,False,False,No Action Required,txt,form
+complaint_0961,Imran Clark,imran.clark961@example.com,(913) 555-5455,Service Quality,True,False,True,Resolved,txt,email
+complaint_0962,Grace Singh,grace.singh962@example.com,,Service Quality,True,False,True,Resolved,pdf,form
+complaint_0963,Sophia Wilson,sophia.wilson963@example.com,9334580870,Product Defect,True,False,True,Resolved,pdf,form
+complaint_0964,Arjun Desai,arjun.desai964@example.com,9147427771,Delivery,True,False,False,In Progress,txt,form
+complaint_0965,Sanjay Sharma,sanjay.sharma965@example.com,(566) 555-8411,Service Quality,True,False,False,In Progress,txt,email
+complaint_0966,Rohan Kapoor,rohan.kapoor966@example.com,9242408411,Product Defect,True,True,False,Escalated,docx,email
+complaint_0967,Imran Taylor,imran.taylor967@example.com,,Delivery,True,False,False,Resolved,docx,form
+complaint_0968,Meera Das,meera.das968@example.com,9385765752,Technical Issue,True,False,False,In Progress,txt,email
+complaint_0969,Rohan Johnson,rohan.johnson969@example.com,+1 486-555-6172,Product Defect,True,False,True,In Progress,txt,form
+complaint_0970,Anita Singh,anita.singh970@example.com,+91 98853 61721,Technical Issue,True,False,False,In Progress,docx,form
+complaint_0971,Manish Verma,manish.verma971@example.com,(738) 555-9807,Billing,True,False,True,Resolved,txt,email
+complaint_0972,Sara Rao,sara.rao972@example.com,+1 274-555-7916,Technical Issue,True,False,True,In Progress,txt,email
+feedback_0973,Priya Clark,priya.clark973@example.com,(369) 555-2328,Other,False,False,False,No Action Required,docx,form
+complaint_0974,John Mehta,john.mehta974@example.com,+91 93453 56312,Product Defect,True,True,False,Escalated,docx,form
+complaint_0975,Tanvi Bose,tanvi.bose975@example.com,+91 93467 33032,Product Defect,True,False,True,In Progress,txt,form
+complaint_0976,Manish Khan,manish.khan976@example.com,(291) 555-6922,Technical Issue,True,False,False,In Progress,txt,form
+complaint_0977,John Patel,john.patel977@example.com,+1 948-555-1686,Service Quality,True,False,True,Open,pdf,email
+complaint_0978,Ananya Sharma,ananya.sharma978@example.com,9235040945,Billing,True,False,True,Resolved,docx,email
+complaint_0979,Pooja Brown,pooja.brown979@example.com,9687849670,Delivery,True,True,True,Escalated,txt,form
+complaint_0980,Vikram Thomas,vikram.thomas980@example.com,(944) 555-3799,Service Quality,True,False,True,In Progress,docx,form
+complaint_0981,Michael Kapoor,michael.kapoor981@example.com,,Billing,True,False,True,Open,txt,form
+complaint_0982,John Gupta,john.gupta982@example.com,9415500894,Refund,True,False,True,Open,docx,email
+complaint_0983,Liam Rao,liam.rao983@example.com,+91 94700 24282,Product Defect,True,False,False,Resolved,pdf,email
+complaint_0984,Faisal Mehta,faisal.mehta984@example.com,+91 95773 41302,Refund,True,False,True,Open,docx,form
+complaint_0985,Meera Desai,meera.desai985@example.com,+1 739-555-8642,Technical Issue,True,False,False,Open,pdf,form
+feedback_0986,Lakshmi Singh,,,Other,False,False,False,No Action Required,pdf,email
+complaint_0987,Emily Nair,emily.nair987@example.com,+1 766-555-9592,Billing,True,False,False,Resolved,docx,form
+complaint_0988,Manish Wilson,manish.wilson988@example.com,,Product Defect,True,False,False,Open,txt,email
+feedback_0989,Neha Mehta,neha.mehta989@example.com,+91 93018 78938,Other,False,False,False,No Action Required,pdf,form
+complaint_0990,Daniel Rao,daniel.rao990@example.com,+91 93282 63382,Refund,True,False,True,Resolved,pdf,form
+complaint_0991,Tanvi Thomas,tanvi.thomas991@example.com,+1 966-555-1702,Product Defect,True,False,False,In Progress,docx,email
+complaint_0992,Meera Nair,meera.nair992@example.com,+1 219-555-1690,Refund,True,False,True,Open,docx,email
+complaint_0993,Karan Taylor,karan.taylor993@example.com,(964) 555-4487,Billing,True,False,False,Open,pdf,email
+complaint_0994,Meera Bose,meera.bose994@example.com,+1 635-555-3336,Service Quality,True,False,True,Resolved,docx,form
+complaint_0995,Imran Singh,imran.singh995@example.com,9537503892,Billing,True,False,True,Resolved,txt,email
+complaint_0996,John Smith,john.smith996@example.com,+91 95740 47455,Service Quality,True,False,False,Resolved,docx,email
+complaint_0997,Olivia Johnson,olivia.johnson997@example.com,+1 873-555-5856,Service Quality,True,False,True,In Progress,pdf,form
+feedback_0998,Meera Patel,meera.patel998@example.com,,Other,False,False,False,No Action Required,docx,form
+complaint_0999,Karan Das,karan.das999@example.com,+91 97681 91555,Technical Issue,True,False,False,Resolved,docx,form
+complaint_1000,Imran Verma,imran.verma1000@example.com,9658339066,Service Quality,True,False,False,Resolved,docx,form

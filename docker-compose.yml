@@ -1,0 +1,22 @@
+# docker compose up --build      (API :8000, Streamlit :8501, Gradio :7860)
+# Secrets come from your local .env (copy .env.example); it is never baked into the image.
+x-common: &common
+  build: .
+  env_file:
+    - path: .env
+      required: false
+  volumes:
+    - ./data:/app/data
+    - ./output:/app/output
+services:
+  api:
+    <<: *common
+    ports: ["8000:8000"]
+  streamlit:
+    <<: *common
+    command: ["streamlit", "run", "streamlit_app.py", "--server.port=8501", "--server.address=0.0.0.0", "--server.headless=true"]
+    ports: ["8501:8501"]
+  gradio:
+    <<: *common
+    command: ["python", "gradio_app.py"]
+    ports: ["7860:7860"]
